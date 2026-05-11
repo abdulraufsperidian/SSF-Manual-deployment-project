@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Review_Comments_Req_Initial_Review</fullName>
+    <active>true</active>
+    <description>shibija:26May25:to make review comments required for commercial building automation initial review
+Rauf:25July25:to make review comments required for initial Review Review if the review type is correct required
+Saba: 5thMay26 US: 85303 tree per rev</description>
+    <errorConditionFormula>AND(
+  OR(
+   
+    AND(
+      OR(
+        ISPICKVAL(MUSW__Type__c, &apos;Building Initial Review&apos;),
+        ISPICKVAL(MUSW__Type__c, &apos;Fire Initial Review&apos;),
+        ISPICKVAL(MUSW__Type__c, &apos;Planning Initial Review&apos;),
+        ISPICKVAL(MUSW__Type__c, &apos;Initial Review&apos;)
+      ),
+      ISBLANK(SSF_Review_Comments__c),
+      ISPICKVAL(MUSW__Completed_Action__c, &apos;Corrections Required&apos;),
+      ISPICKVAL(MUSW__Status__c, &apos;Completed&apos;),
+      OR(
+        ISCHANGED(MUSW__Type__c),
+        ISCHANGED(MUSW__Completed_Action__c)
+      )
+    ),
+    AND(
+      ISPICKVAL(MUSW__Type__c, &apos;Tree Permit Review&apos;),
+      ISPICKVAL(MUSW__Completed_Action__c, &apos;Corrections Required&apos;),
+      ISPICKVAL(MUSW__Status__c, &apos;Completed&apos;),
+      ISBLANK(SSF_Review_Comments__c),
+      OR(
+        ISCHANGED(MUSW__Type__c),
+        ISCHANGED(MUSW__Completed_Action__c)
+      )
+    )
+  )
+)</errorConditionFormula>
+    <errorMessage>Review Comments is Required</errorMessage>
+</ValidationRule>

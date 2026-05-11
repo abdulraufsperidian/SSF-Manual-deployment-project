@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebLink xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspections_List_View_Board1</fullName>
+    <availability>online</availability>
+    <description>Umema: 9-Sep-2025: Created for Inspection List View Board</description>
+    <displayType>massActionButton</displayType>
+    <encodingKey>UTF-8</encodingKey>
+    <linkType>url</linkType>
+    <masterLabel>Inspections List View Board</masterLabel>
+    <openType>replace</openType>
+    <protected>false</protected>
+    <requireRowSelection>true</requireRowSelection>
+    <url>https://ssfca--ssfdev.sandbox.lightning.force.com/lightning/n/Inspections_List_View_Board1</url>
+</WebLink>

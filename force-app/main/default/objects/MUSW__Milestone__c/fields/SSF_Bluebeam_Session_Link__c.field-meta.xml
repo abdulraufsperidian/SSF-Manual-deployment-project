@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Bluebeam_Session_Link__c</fullName>
+    <description>shibija:09-July-25:blue beam session link</description>
+    <externalId>false</externalId>
+    <formula>if(ISBLANK(MUSW__BG_Bluebeam_Session_Id__c),&apos;&apos;,HYPERLINK(&quot;https://studio.bluebeam.com/hyperlink.html?link=studio.bluebeam.com/sessions/&quot; &amp;MUSW__BG_Bluebeam_Session_Id__c, Name,&quot;_blank&quot; ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Bluebeam Session Link</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

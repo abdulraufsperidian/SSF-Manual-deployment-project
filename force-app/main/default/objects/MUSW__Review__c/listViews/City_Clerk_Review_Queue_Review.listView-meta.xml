@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>City_Clerk_Review_Queue_Review</fullName>
+    <filterScope>Queue</filterScope>
+    <label>City Clerk Review Queue</label>
+    <queue>City_Clerk_Review_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

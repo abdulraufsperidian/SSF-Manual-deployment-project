@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>TAC_Review</fullName>
+    <active>true</active>
+    <description>Umema: 4-May-2026: Created for Review templates other than Field Review for TAC Permit</description>
+    <label>TAC Review</label>
+    <picklistValues>
+        <picklist>MUSW__Completed_Action__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Required_Skills__c</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type__c</picklist>
+        <values>
+            <fullName>Accessibility Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Admin Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building - Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Business License Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CCC Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Caltrans Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City Attorney Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Code Enforcement Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Energy Code Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Permits - Transportation Permit Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Stamping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental Impact Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expedited Fire Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire - Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Film Permit Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Safety Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Stamping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LAFCO Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mechanical Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Stamping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Recreation Film Permit Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending Repairs Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning - Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plumbing Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police - Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Film Permit Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Event Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Works Film Permit Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Works Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Works and Land Development Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Development Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structural Engineering Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TAC Field Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Video Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality - Contractor Registration Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Plan Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

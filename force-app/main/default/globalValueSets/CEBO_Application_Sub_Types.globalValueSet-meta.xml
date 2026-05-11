@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Flood Zone</fullName>
+        <default>false</default>
+        <label>Flood Zone</label>
+    </customValue>
+    <customValue>
+        <fullName>Zoning</fullName>
+        <default>false</default>
+        <label>Zoning</label>
+    </customValue>
+    <customValue>
+        <fullName>Preliminary Site Plan</fullName>
+        <default>false</default>
+        <label>Preliminary Site Plan</label>
+    </customValue>
+    <customValue>
+        <fullName>Final Site Plan</fullName>
+        <default>false</default>
+        <label>Final Site Plan</label>
+    </customValue>
+    <customValue>
+        <fullName>Site Plan Amendment</fullName>
+        <default>false</default>
+        <label>Site Plan Amendment</label>
+    </customValue>
+    <customValue>
+        <fullName>Request</fullName>
+        <default>false</default>
+        <label>Request</label>
+    </customValue>
+    <customValue>
+        <fullName>Amendment</fullName>
+        <default>false</default>
+        <label>Amendment</label>
+    </customValue>
+    <customValue>
+        <fullName>Renewal</fullName>
+        <default>false</default>
+        <label>Renewal</label>
+    </customValue>
+    <customValue>
+        <fullName>Split</fullName>
+        <default>false</default>
+        <label>Split</label>
+    </customValue>
+    <customValue>
+        <fullName>Merge / Amalgamation</fullName>
+        <default>false</default>
+        <label>Merge / Amalgamation</label>
+    </customValue>
+    <customValue>
+        <fullName>Lot Line Adjustment</fullName>
+        <default>false</default>
+        <label>Lot Line Adjustment</label>
+    </customValue>
+    <customValue>
+        <fullName>Multi-Lot</fullName>
+        <default>false</default>
+        <label>Multi-Lot</label>
+    </customValue>
+    <customValue>
+        <fullName>Re-Zoning</fullName>
+        <default>false</default>
+        <label>Re-Zoning</label>
+    </customValue>
+    <customValue>
+        <fullName>Development</fullName>
+        <default>false</default>
+        <label>Development</label>
+    </customValue>
+    <customValue>
+        <fullName>General Plan</fullName>
+        <default>false</default>
+        <label>General Plan</label>
+    </customValue>
+    <customValue>
+        <fullName>Area Plan</fullName>
+        <default>false</default>
+        <label>Area Plan</label>
+    </customValue>
+    <customValue>
+        <fullName>Liquor</fullName>
+        <default>false</default>
+        <label>Liquor</label>
+    </customValue>
+    <customValue>
+        <fullName>Specific</fullName>
+        <default>false</default>
+        <label>Specific</label>
+    </customValue>
+    <customValue>
+        <fullName>Zoning Verification</fullName>
+        <default>false</default>
+        <label>Zoning Verification</label>
+    </customValue>
+    <customValue>
+        <fullName>Lot Line Verification</fullName>
+        <default>false</default>
+        <label>Lot Line Verification</label>
+    </customValue>
+    <customValue>
+        <fullName>Conformance Certificate</fullName>
+        <default>false</default>
+        <label>Conformance Certificate</label>
+    </customValue>
+    <customValue>
+        <fullName>Conditional</fullName>
+        <default>false</default>
+        <label>Conditional</label>
+    </customValue>
+    <customValue>
+        <fullName>Residential</fullName>
+        <default>false</default>
+        <label>Residential</label>
+    </customValue>
+    <customValue>
+        <fullName>Non-Residential</fullName>
+        <default>false</default>
+        <label>Non-Residential</label>
+    </customValue>
+    <customValue>
+        <fullName>New Construction</fullName>
+        <default>false</default>
+        <label>New Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Addition/Modification</fullName>
+        <default>false</default>
+        <label>Addition/Modification</label>
+    </customValue>
+    <customValue>
+        <fullName>Change of Use</fullName>
+        <default>false</default>
+        <label>Change of Use</label>
+    </customValue>
+    <customValue>
+        <fullName>New Cannabis Operation</fullName>
+        <default>false</default>
+        <label>New Cannabis Operation</label>
+    </customValue>
+    <customValue>
+        <fullName>Renewal of Existing Cannabis Operation</fullName>
+        <default>false</default>
+        <label>Renewal of Existing Cannabis Operation</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Cell within Public Right of Way</fullName>
+        <default>false</default>
+        <label>Small Cell within Public Right of Way</label>
+    </customValue>
+    <customValue>
+        <fullName>Private</fullName>
+        <default>false</default>
+        <label>Private</label>
+    </customValue>
+    <customValue>
+        <fullName>New Signage</fullName>
+        <default>false</default>
+        <label>New Signage</label>
+    </customValue>
+    <customValue>
+        <fullName>Replacement of Existing</fullName>
+        <default>false</default>
+        <label>Replacement of Existing</label>
+    </customValue>
+    <customValue>
+        <fullName>Amendment to Existing Master Sign Program</fullName>
+        <default>false</default>
+        <label>Amendment to Existing Master Sign Program</label>
+    </customValue>
+    <masterLabel>Application Sub Types</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

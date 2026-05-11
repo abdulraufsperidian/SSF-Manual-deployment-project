@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Milestone_Name__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Milestone Name</label>
+    <required>true</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Admin Review</fullName>
+                <default>false</default>
+                <label>Admin Review</label>
+            </value>
+            <value>
+                <fullName>Inspection</fullName>
+                <default>false</default>
+                <label>Inspection</label>
+            </value>
+            <value>
+                <fullName>Plan Review</fullName>
+                <default>false</default>
+                <label>Plan Review</label>
+            </value>
+            <value>
+                <fullName>Initial Review</fullName>
+                <default>false</default>
+                <label>Initial Review</label>
+            </value>
+            <value>
+                <fullName>Final Review</fullName>
+                <default>false</default>
+                <label>Final Review</label>
+            </value>
+            <value>
+                <fullName>Staff Review</fullName>
+                <default>false</default>
+                <label>Staff Review</label>
+            </value>
+            <value>
+                <fullName>Final Inspection</fullName>
+                <default>false</default>
+                <label>Final Inspection</label>
+            </value>
+            <value>
+                <fullName>Appeal</fullName>
+                <default>false</default>
+                <label>Appeal</label>
+            </value>
+            <value>
+                <fullName>Review</fullName>
+                <default>false</default>
+                <label>Review</label>
+            </value>
+            <value>
+                <fullName>Planning Initial Review</fullName>
+                <default>false</default>
+                <label>Planning Initial Review</label>
+            </value>
+            <value>
+                <fullName>Pre-Applcation Review</fullName>
+                <default>false</default>
+                <label>Pre-Applcation Review</label>
+            </value>
+            <value>
+                <fullName>Completeness Review</fullName>
+                <default>false</default>
+                <label>Completeness Review</label>
+            </value>
+            <value>
+                <fullName>Compliance Review</fullName>
+                <default>false</default>
+                <label>Compliance Review</label>
+            </value>
+            <value>
+                <fullName>Mapping Review</fullName>
+                <default>false</default>
+                <label>Mapping Review</label>
+            </value>
+            <value>
+                <fullName>Stamping Review</fullName>
+                <default>false</default>
+                <label>Stamping Review</label>
+            </value>
+            <value>
+                <fullName>City Attorney Review</fullName>
+                <default>false</default>
+                <label>City Attorney Review</label>
+            </value>
+            <value>
+                <fullName>LAFCO Review</fullName>
+                <default>false</default>
+                <label>LAFCO Review</label>
+            </value>
+            <value>
+                <fullName>CCC Review</fullName>
+                <default>false</default>
+                <label>CCC Review</label>
+            </value>
+            <value>
+                <fullName>Private Event Review</fullName>
+                <default>false</default>
+                <label>Private Event Review</label>
+            </value>
+            <value>
+                <fullName>Caltrans Review</fullName>
+                <default>false</default>
+                <label>Caltrans Review</label>
+            </value>
+            <value>
+                <fullName>Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Zoning Verification Letter</fullName>
+                <default>false</default>
+                <label>Zoning Verification Letter</label>
+            </value>
+            <value>
+                <fullName>Film Permit Review</fullName>
+                <default>false</default>
+                <label>Film Permit Review</label>
+            </value>
+            <value>
+                <fullName>Tree Permit Review</fullName>
+                <default>false</default>
+                <label>Tree Permit Review</label>
+            </value>
+            <value>
+                <fullName>Dig Once Advertisement</fullName>
+                <default>false</default>
+                <label>Dig Once Advertisement</label>
+            </value>
+            <value>
+                <fullName>Dig Once Collocation</fullName>
+                <default>false</default>
+                <label>Dig Once Collocation</label>
+            </value>
+            <value>
+                <fullName>TAC Review</fullName>
+                <default>false</default>
+                <label>TAC Review</label>
+            </value>
+            <value>
+                <fullName>TAC Field Review</fullName>
+                <default>false</default>
+                <label>TAC Field Review</label>
+            </value>
+            <value>
+                <fullName>Public Arts Review</fullName>
+                <default>false</default>
+                <label>Public Arts Review</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

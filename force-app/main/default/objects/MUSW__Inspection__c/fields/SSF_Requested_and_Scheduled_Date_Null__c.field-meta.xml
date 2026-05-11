@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Requested_and_Scheduled_Date_Null__c</fullName>
+    <description>shibija:15-Sep:25-to use in record page toshow display message, since date not support in filter</description>
+    <formula>AND( Text(MUSW__Permit__r.MUSW__Type2__c)=&apos;Major Encroachment&apos;,ISNULL(MUSW__Requested_Start_DateTime__c ),ISNULL(MUSW__Scheduled_Start_Date__c  ))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Requested and Scheduled Date Null?</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

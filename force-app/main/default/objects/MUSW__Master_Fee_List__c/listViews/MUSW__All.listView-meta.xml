@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__All</fullName>
+    <columns>NAME</columns>
+    <columns>MUSW__Type__c</columns>
+    <columns>Permit_Use_Class__c</columns>
+    <columns>MUSW__Fee_Description__c</columns>
+    <columns>MUSW__Fee_Calculation_Type__c</columns>
+    <columns>MUSW__Object_Types__c</columns>
+    <columns>Additional_Calculation_Fields__c</columns>
+    <columns>MUSW__Object_Record_Types__c</columns>
+    <columns>MUSW__Standard_Price__c</columns>
+    <columns>MUSW__Active__c</columns>
+    <columns>clariti__Tier__c</columns>
+    <columns>MUSW__Fee_Formula__c</columns>
+    <columns>clariti__ARLedgerAccountNumber__c</columns>
+    <columns>MUSW__Permit_Phases__c</columns>
+    <columns>MUSW__Permit_Statuses__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All</label>
+</ListView>

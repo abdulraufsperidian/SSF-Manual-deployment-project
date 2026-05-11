@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Fee Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Administration</fullName>
+                <default>false</default>
+                <label>Administration</label>
+            </value>
+            <value>
+                <fullName>Mandatory Residential Fees</fullName>
+                <default>false</default>
+                <label>Mandatory Residential Fees</label>
+            </value>
+            <value>
+                <fullName>Permit Fee</fullName>
+                <default>false</default>
+                <label>Permit Fee</label>
+            </value>
+            <value>
+                <fullName>Mandatory Commercial Fees</fullName>
+                <default>false</default>
+                <label>Mandatory Commercial Fees</label>
+            </value>
+            <value>
+                <fullName>Commercial Plan Check Fees</fullName>
+                <default>false</default>
+                <label>Commercial Plan Check Fees</label>
+            </value>
+            <value>
+                <fullName>Engineering Fee</fullName>
+                <default>false</default>
+                <label>Engineering Fee</label>
+            </value>
+            <value>
+                <fullName>Commercial Permit Fee</fullName>
+                <default>false</default>
+                <label>Commercial Permit Fee</label>
+            </value>
+            <value>
+                <fullName>Bike &amp; Ped Commercial Impact Fee</fullName>
+                <default>false</default>
+                <label>Bike &amp; Ped Commercial Impact Fee</label>
+            </value>
+            <value>
+                <fullName>Fire Fees</fullName>
+                <default>false</default>
+                <label>Fire Fees</label>
+            </value>
+            <value>
+                <fullName>Building Plan Review - Planning</fullName>
+                <default>false</default>
+                <label>Building Plan Review - Planning</label>
+            </value>
+            <value>
+                <fullName>Child Care Impact Fee - Nonresidential</fullName>
+                <default>false</default>
+                <label>Child Care Impact Fee - Nonresidential</label>
+            </value>
+            <value>
+                <fullName>Citywide Transportation Impact Fee - Non Residential</fullName>
+                <default>false</default>
+                <label>Citywide Transportation Impact Fee - Non Residential</label>
+            </value>
+            <value>
+                <fullName>Bike &amp; Ped Residential Impact Fee</fullName>
+                <default>false</default>
+                <label>Bike &amp; Ped Residential Impact Fee</label>
+            </value>
+            <value>
+                <fullName>Residential Permit Fee</fullName>
+                <default>false</default>
+                <label>Residential Permit Fee</label>
+            </value>
+            <value>
+                <fullName>Residential Plan Check Fees</fullName>
+                <default>false</default>
+                <label>Residential Plan Check Fees</label>
+            </value>
+            <value>
+                <fullName>Planning Fees</fullName>
+                <default>false</default>
+                <label>Planning Fees</label>
+            </value>
+            <value>
+                <fullName>Building Permit Fees</fullName>
+                <default>false</default>
+                <label>Building Permit Fees</label>
+            </value>
+            <value>
+                <fullName>Engineering Inspections</fullName>
+                <default>false</default>
+                <label>Engineering Inspections</label>
+            </value>
+            <value>
+                <fullName>Police Fees</fullName>
+                <default>false</default>
+                <label>Police Fees</label>
+            </value>
+            <value>
+                <fullName>Code Enforcement Fees</fullName>
+                <default>false</default>
+                <label>Code Enforcement Fees</label>
+            </value>
+            <value>
+                <fullName>State Mandated Fee</fullName>
+                <default>false</default>
+                <label>State Mandated Fee</label>
+            </value>
+            <value>
+                <fullName>City Manager Fee</fullName>
+                <default>false</default>
+                <label>City Manager Fee</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Recreation Fee</fullName>
+                <default>false</default>
+                <label>Parks &amp; Recreation Fee</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

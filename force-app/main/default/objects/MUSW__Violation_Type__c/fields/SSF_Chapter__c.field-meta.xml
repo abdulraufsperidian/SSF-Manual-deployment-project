@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Chapter__c</fullName>
+    <description>shibija:10-Oct-25:created to store Chapter ,since Code number field id unique using this field to map chapter</description>
+    <externalId>false</externalId>
+    <label>Chapter</label>
+    <length>60</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

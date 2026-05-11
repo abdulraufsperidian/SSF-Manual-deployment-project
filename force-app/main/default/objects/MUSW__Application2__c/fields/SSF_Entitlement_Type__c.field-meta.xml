@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Entitlement_Type__c</fullName>
+    <description>shibija:29July25-planning application story 49684</description>
+    <label>Entitlement Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Affordable Housing Agreement</fullName>
+                <default>false</default>
+                <label>Affordable Housing Agreement</label>
+            </value>
+            <value>
+                <fullName>Appeals</fullName>
+                <default>false</default>
+                <label>Appeals</label>
+            </value>
+            <value>
+                <fullName>Beekeeping</fullName>
+                <default>false</default>
+                <label>Beekeeping</label>
+            </value>
+            <value>
+                <fullName>Cannabis</fullName>
+                <default>false</default>
+                <label>Cannabis</label>
+            </value>
+            <value>
+                <fullName>Certificate of Alteration</fullName>
+                <default>false</default>
+                <label>Certificate of Alteration</label>
+            </value>
+            <value>
+                <fullName>Chief Planner Decision</fullName>
+                <default>false</default>
+                <label>Chief Planner Decision</label>
+            </value>
+            <value>
+                <fullName>City Attorney Cost Recovery</fullName>
+                <default>false</default>
+                <label>City Attorney Cost Recovery</label>
+            </value>
+            <value>
+                <fullName>City Pole for Small Cell</fullName>
+                <default>false</default>
+                <label>City Pole for Small Cell</label>
+            </value>
+            <value>
+                <fullName>Community Benefit</fullName>
+                <default>false</default>
+                <label>Community Benefit</label>
+            </value>
+            <value>
+                <fullName>Conditional Use Permit</fullName>
+                <default>false</default>
+                <label>Conditional Use Permit</label>
+            </value>
+            <value>
+                <fullName>Conditional Use Permit Modification</fullName>
+                <default>false</default>
+                <label>Conditional Use Permit Modification</label>
+            </value>
+            <value>
+                <fullName>Density Bonus</fullName>
+                <default>false</default>
+                <label>Density Bonus</label>
+            </value>
+            <value>
+                <fullName>Design Review</fullName>
+                <default>false</default>
+                <label>Design Review</label>
+            </value>
+            <value>
+                <fullName>Design Review Modification</fullName>
+                <default>false</default>
+                <label>Design Review Modification</label>
+            </value>
+            <value>
+                <fullName>Development Agreement</fullName>
+                <default>false</default>
+                <label>Development Agreement</label>
+            </value>
+            <value>
+                <fullName>Development Agreement Amendment</fullName>
+                <default>false</default>
+                <label>Development Agreement Amendment</label>
+            </value>
+            <value>
+                <fullName>Environmental Consistency Analysis</fullName>
+                <default>false</default>
+                <label>Environmental Consistency Analysis</label>
+            </value>
+            <value>
+                <fullName>Environmental Impact Report</fullName>
+                <default>false</default>
+                <label>Environmental Impact Report</label>
+            </value>
+            <value>
+                <fullName>General Plan Amendment</fullName>
+                <default>false</default>
+                <label>General Plan Amendment</label>
+            </value>
+            <value>
+                <fullName>General Plan Conformity</fullName>
+                <default>false</default>
+                <label>General Plan Conformity</label>
+            </value>
+            <value>
+                <fullName>Master Plan</fullName>
+                <default>false</default>
+                <label>Master Plan</label>
+            </value>
+            <value>
+                <fullName>Master Plan Modification</fullName>
+                <default>false</default>
+                <label>Master Plan Modification</label>
+            </value>
+            <value>
+                <fullName>Master Sign Program</fullName>
+                <default>false</default>
+                <label>Master Sign Program</label>
+            </value>
+            <value>
+                <fullName>Minor Use Permit</fullName>
+                <default>false</default>
+                <label>Minor Use Permit</label>
+            </value>
+            <value>
+                <fullName>Minor Use Permit Modification</fullName>
+                <default>false</default>
+                <label>Minor Use Permit Modification</label>
+            </value>
+            <value>
+                <fullName>Negative Declaration, Mitigated Negative Declaration</fullName>
+                <default>false</default>
+                <label>Negative Declaration, Mitigated Negative Declaration</label>
+            </value>
+            <value>
+                <fullName>Outdoor Dining Permit</fullName>
+                <default>false</default>
+                <label>Outdoor Dining Permit</label>
+            </value>
+            <value>
+                <fullName>Parcel Map</fullName>
+                <default>false</default>
+                <label>Parcel Map</label>
+            </value>
+            <value>
+                <fullName>Parking Management and Monitoring Plan</fullName>
+                <default>false</default>
+                <label>Parking Management and Monitoring Plan</label>
+            </value>
+            <value>
+                <fullName>PG&amp;E Pole for Small Cell</fullName>
+                <default>false</default>
+                <label>PG&amp;E Pole for Small Cell</label>
+            </value>
+            <value>
+                <fullName>Planned Development</fullName>
+                <default>false</default>
+                <label>Planned Development</label>
+            </value>
+            <value>
+                <fullName>Planned Development Modification</fullName>
+                <default>false</default>
+                <label>Planned Development Modification</label>
+            </value>
+            <value>
+                <fullName>Precise Plan</fullName>
+                <default>false</default>
+                <label>Precise Plan</label>
+            </value>
+            <value>
+                <fullName>Precise Plan Modification</fullName>
+                <default>false</default>
+                <label>Precise Plan Modification</label>
+            </value>
+            <value>
+                <fullName>Short Term Rental</fullName>
+                <default>false</default>
+                <label>Short Term Rental</label>
+            </value>
+            <value>
+                <fullName>Sign Permit</fullName>
+                <default>false</default>
+                <label>Sign Permit</label>
+            </value>
+            <value>
+                <fullName>Small Cell</fullName>
+                <default>false</default>
+                <label>Small Cell</label>
+            </value>
+            <value>
+                <fullName>Specific Plan</fullName>
+                <default>false</default>
+                <label>Specific Plan</label>
+            </value>
+            <value>
+                <fullName>Specific Plan Amendment</fullName>
+                <default>false</default>
+                <label>Specific Plan Amendment</label>
+            </value>
+            <value>
+                <fullName>Subdivision Map</fullName>
+                <default>false</default>
+                <label>Subdivision Map</label>
+            </value>
+            <value>
+                <fullName>Temporary Use Permit</fullName>
+                <default>false</default>
+                <label>Temporary Use Permit</label>
+            </value>
+            <value>
+                <fullName>Tentative Subdivision Map</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Tentative Subdivision Map</label>
+            </value>
+            <value>
+                <fullName>Transportation Demand Management Program</fullName>
+                <default>false</default>
+                <label>Transportation Demand Management Program</label>
+            </value>
+            <value>
+                <fullName>Variance</fullName>
+                <default>false</default>
+                <label>Variance</label>
+            </value>
+            <value>
+                <fullName>Waivers &amp; Modification Major</fullName>
+                <default>false</default>
+                <label>Waivers &amp; Modification Major</label>
+            </value>
+            <value>
+                <fullName>Waivers &amp; Modification Minor</fullName>
+                <default>false</default>
+                <label>Waivers &amp; Modification Minor</label>
+            </value>
+            <value>
+                <fullName>Zoning Map Amendment</fullName>
+                <default>false</default>
+                <label>Zoning Map Amendment</label>
+            </value>
+            <value>
+                <fullName>Zoning Text Amendment</fullName>
+                <default>false</default>
+                <label>Zoning Text Amendment</label>
+            </value>
+            <value>
+                <fullName>Zoning Verification Letter</fullName>
+                <default>false</default>
+                <label>Zoning Verification Letter</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

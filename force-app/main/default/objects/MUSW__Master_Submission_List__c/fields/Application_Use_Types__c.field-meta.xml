@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Use_Types__c</fullName>
+    <description>Rauf: 21July25: Created for Planning Application Residential</description>
+    <label>Application Use_Types</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>MUSW__Use_Types</valueSetName>
+    </valueSet>
+</CustomField>

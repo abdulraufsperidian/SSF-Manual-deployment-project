@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSFEngineerapprovalrequired</fullName>
+    <active>true</active>
+    <description>shibija:15-09-25:Major encroachment</description>
+    <errorConditionFormula>AND(Text( MUSW__Type__c )=&apos;Engineering Final&apos;,ISCHANGED( MUSW__Scheduled_Start_Date__c ),NOT(ISNULL( MUSW__Scheduled_Start_Date__c )), Engineer_Approval__c =false)</errorConditionFormula>
+    <errorMessage>Engineer approval required. Engineer Approval must = Yes before entering a Scheduled Date for the Final.</errorMessage>
+</ValidationRule>

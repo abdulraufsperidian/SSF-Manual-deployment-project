@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Required_Inspection_Outcome</fullName>
+    <active>true</active>
+    <description>Umema: 14-April-2026: US82583</description>
+    <errorConditionFormula>AND(ISPICKVAL( MUSW__Status__c , &apos;Completed&apos;),  ISCHANGED(MUSW__Status__c ), 
+ISBLANK(  TEXT(Inspection_Outcome__c ) ) )</errorConditionFormula>
+    <errorDisplayField>Inspection_Outcome__c</errorDisplayField>
+    <errorMessage>Inspection Outcome is required when Status is set to Completed.</errorMessage>
+</ValidationRule>

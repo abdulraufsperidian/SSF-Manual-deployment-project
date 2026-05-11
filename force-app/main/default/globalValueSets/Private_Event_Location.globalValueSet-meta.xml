@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>All Souls Catholic Church</fullName>
+        <default>false</default>
+        <label>All Souls Catholic Church</label>
+    </customValue>
+    <customValue>
+        <fullName>Basque Cultural Center</fullName>
+        <default>false</default>
+        <label>Basque Cultural Center</label>
+    </customValue>
+    <customValue>
+        <fullName>Dominic’s at Oyster Point / OP Yacht Club</fullName>
+        <default>false</default>
+        <label>Dominic’s at Oyster Point / OP Yacht Club</label>
+    </customValue>
+    <customValue>
+        <fullName>El Camino High School</fullName>
+        <default>false</default>
+        <label>El Camino High School</label>
+    </customValue>
+    <customValue>
+        <fullName>Elks Lodge</fullName>
+        <default>false</default>
+        <label>Elks Lodge</label>
+    </customValue>
+    <customValue>
+        <fullName>Fernekes Building</fullName>
+        <default>false</default>
+        <label>Fernekes Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Genentech</fullName>
+        <default>false</default>
+        <label>Genentech</label>
+    </customValue>
+    <customValue>
+        <fullName>LPR (Library, Park &amp; Rec)</fullName>
+        <default>false</default>
+        <label>LPR (Library, Park &amp; Rec)</label>
+    </customValue>
+    <customValue>
+        <fullName>Mater Dolorosa Catholic Parish</fullName>
+        <default>false</default>
+        <label>Mater Dolorosa Catholic Parish</label>
+    </customValue>
+    <customValue>
+        <fullName>Morelos Hall</fullName>
+        <default>false</default>
+        <label>Morelos Hall</label>
+    </customValue>
+    <customValue>
+        <fullName>Municipal Services Building (MSB)</fullName>
+        <default>false</default>
+        <label>Municipal Services Building (MSB)</label>
+    </customValue>
+    <customValue>
+        <fullName>Orange Memorial Park</fullName>
+        <default>false</default>
+        <label>Orange Memorial Park</label>
+    </customValue>
+    <customValue>
+        <fullName>SSF Conference Center</fullName>
+        <default>false</default>
+        <label>SSF Conference Center</label>
+    </customValue>
+    <customValue>
+        <fullName>SSF High School</fullName>
+        <default>false</default>
+        <label>SSF High School</label>
+    </customValue>
+    <customValue>
+        <fullName>Santo Cristo Hall</fullName>
+        <default>false</default>
+        <label>Santo Cristo Hall</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Veronica’s Catholic Parish</fullName>
+        <default>false</default>
+        <label>St. Veronica’s Catholic Parish</label>
+    </customValue>
+    <customValue>
+        <fullName>St. Augustine’s Catholic Parish</fullName>
+        <default>false</default>
+        <label>St. Augustine’s Catholic Parish</label>
+    </customValue>
+    <customValue>
+        <fullName>The State Room</fullName>
+        <default>false</default>
+        <label>The State Room</label>
+    </customValue>
+    <customValue>
+        <fullName>Terra Bay Recreation Center</fullName>
+        <default>false</default>
+        <label>Terra Bay Recreation Center</label>
+    </customValue>
+    <customValue>
+        <fullName>Women’s Club</fullName>
+        <default>false</default>
+        <label>Women’s Club</label>
+    </customValue>
+    <customValue>
+        <fullName>Westborough Recreation Building (Alice Bulos Community Center)</fullName>
+        <default>false</default>
+        <label>Westborough Recreation Building (Alice Bulos Community Center)</label>
+    </customValue>
+    <description>Rauf: 14Oct25:Created for Private Event Permit</description>
+    <masterLabel>Private Event Location</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Prevent_Unpayable_Fee_With_Payments</fullName>
+    <active>true</active>
+    <description>Prevent a Fee from being made unpayable if it has existing Payments made against it (Amount Paid &gt; 0).</description>
+    <errorConditionFormula>AND(
+    ISCHANGED(MUSW__Payable__c),
+    NOT(MUSW__Payable__c),
+    MUSW__Amount_Paid__c &gt; 0
+)</errorConditionFormula>
+    <errorDisplayField>MUSW__Payable__c</errorDisplayField>
+    <errorMessage>Fee cannot be made unpayable when it has existing Payments.</errorMessage>
+</ValidationRule>

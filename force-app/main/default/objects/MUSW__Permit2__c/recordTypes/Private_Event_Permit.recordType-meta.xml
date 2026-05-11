@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Private_Event_Permit</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>Private_Event_Permit_Compact_Layout</compactLayoutAssignment>
+    <description>Rauf: 14Oct25:Created for Private Event Permit</description>
+    <label>Private Event Permit</label>
+    <picklistValues>
+        <picklist>ABC_License_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Alcohol_Served__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Alcohol_Types__c</picklist>
+        <values>
+            <fullName>Beer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mixed Drinks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wine</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Event_Sponsored_by_Organization__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type2__c</picklist>
+        <values>
+            <fullName>Private Event Permit</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Minors_Under_18_Attending__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Minors_Under_21_Attending__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Non_Profit_Status__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Open_to_the_Public__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Paid_Admission_Required__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Parent_Permit_Type__c</picklist>
+        <values>
+            <fullName>Police Department</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Permit_Request_Denials__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Prior_SSF_Police_Applications__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Private_Event_Location__c</picklist>
+        <values>
+            <fullName>All Souls Catholic Church</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Basque Cultural Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dominic%E2%80%99s at Oyster Point %2F OP Yacht Club</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El Camino High School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Elks Lodge</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fernekes Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Genentech</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LPR %28Library%2C Park %26 Rec%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mater Dolorosa Catholic Parish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Morelos Hall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Municipal Services Building %28MSB%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Orange Memorial Park</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SSF Conference Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SSF High School</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Santo Cristo Hall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E Augustine%E2%80%99s Catholic Parish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>St%2E Veronica%E2%80%99s Catholic Parish</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Terra Bay Recreation Center</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>The State Room</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Westborough Recreation Building %28Alice Bulos Community Center%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Women%E2%80%99s Club</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>School_District_Function_Type__c</picklist>
+        <values>
+            <fullName>Concert</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Folkloric Recital</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Graduation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Performance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Play</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Promotion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sporting event</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Security_Requirement__c</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sponsor_Organization_Type__c</picklist>
+        <values>
+            <fullName>Benevolent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Charitable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corporation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fraternal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Membership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Partnership</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Religious</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Entertainment_at_Event__c</picklist>
+        <values>
+            <fullName>Band</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>DJ</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type_of_Function__c</picklist>
+        <values>
+            <fullName>Anniversary Party</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Award Ceremony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Baby Shower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Banquet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bicycle Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Birthday Party</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Car Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Catillion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Celebration of Life</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Class Reunions</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Club Member%2FPrivate Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cocktail Reception</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Concert</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Corporate Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cultural Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dance Recital</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dinner Dance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Festivals%2FCarnival</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fun Run%2FWalk</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fundraiser</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Funeral Reception</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Graduation Party</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation Dinner%2FCeremony</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Memorial Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quinceanera</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Religious Event</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SSF Unified School District Events</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sweet 16th</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade Show</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Traffic Control</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wake or Repass</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Weddings</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Will_There_Be_Dancing__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

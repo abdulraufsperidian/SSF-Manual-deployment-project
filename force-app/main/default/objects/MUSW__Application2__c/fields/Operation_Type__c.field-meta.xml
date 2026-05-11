@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Operation_Type__c</fullName>
+    <description>Rauf: 5Sept25: Created for USER STORY 70105</description>
+    <label>Operation Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Commercial Manufacturing</fullName>
+                <default>false</default>
+                <label>Commercial Manufacturing</label>
+            </value>
+            <value>
+                <fullName>Testing Operations</fullName>
+                <default>false</default>
+                <label>Testing Operations</label>
+            </value>
+            <value>
+                <fullName>Distribution Operations</fullName>
+                <default>false</default>
+                <label>Distribution Operations</label>
+            </value>
+            <value>
+                <fullName>Delivery-Only Operations</fullName>
+                <default>false</default>
+                <label>Delivery-Only Operations</label>
+            </value>
+            <value>
+                <fullName>Indoor Cultivation</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Indoor Cultivation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

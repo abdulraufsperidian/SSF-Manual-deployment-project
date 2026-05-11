@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engineering_Encroachment_Queue_Review</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Engineering Encroachment Queue</label>
+    <queue>Engineering_Encroachment_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

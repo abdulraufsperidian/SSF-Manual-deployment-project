@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CEBO_Manual_Selection__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Select if Fee Template is to be used for manual selection and adding Fees to a parent record such as Applications, Permits, Licences, etc</inlineHelpText>
+    <label>Manual Selection</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

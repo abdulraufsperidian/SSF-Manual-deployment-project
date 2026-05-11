@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>2-3</fullName>
+        <default>false</default>
+        <label>2-3</label>
+    </customValue>
+    <customValue>
+        <fullName>4-25</fullName>
+        <default>false</default>
+        <label>4-25</label>
+    </customValue>
+    <customValue>
+        <fullName>25+</fullName>
+        <default>false</default>
+        <label>25+</label>
+    </customValue>
+    <customValue>
+        <fullName>1-10</fullName>
+        <default>false</default>
+        <label>1-10</label>
+    </customValue>
+    <customValue>
+        <fullName>11+</fullName>
+        <default>false</default>
+        <label>11+</label>
+    </customValue>
+    <customValue>
+        <fullName>Apprentice</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Apprentice</label>
+    </customValue>
+    <masterLabel>License Classes</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

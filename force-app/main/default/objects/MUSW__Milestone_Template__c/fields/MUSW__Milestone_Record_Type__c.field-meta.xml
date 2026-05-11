@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Milestone_Record_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Milestone Record Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Admin_Review_Milestone</fullName>
+                <default>true</default>
+                <label>Admin Review Milestone</label>
+            </value>
+            <value>
+                <fullName>Plan_Review_Milestone</fullName>
+                <default>false</default>
+                <label>Plan Review Milestone</label>
+            </value>
+            <value>
+                <fullName>Inspection_Milestone</fullName>
+                <default>false</default>
+                <label>Inspection Milestone</label>
+            </value>
+            <value>
+                <fullName>CEBO_Application_Milestone</fullName>
+                <default>false</default>
+                <label>Application Milestone</label>
+            </value>
+            <value>
+                <fullName>Bingo_Permit_Milestone</fullName>
+                <default>false</default>
+                <label>Bingo Permit Milestone</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

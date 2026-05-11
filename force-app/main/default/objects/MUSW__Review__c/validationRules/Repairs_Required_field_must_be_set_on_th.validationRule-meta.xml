@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Repairs_Required_field_must_be_set_on_th</fullName>
+    <active>true</active>
+    <description>shibija:22-Jan-26:Repairs Required field must be set on the permit to close the Video Review,Sewer Lateral Compliance Certificate</description>
+    <errorConditionFormula>AND(Text(MUSW__Type__c) =&apos;Video Review&apos;, Text(MUSW__Permit2__r.MUSW__Type2__c)=&apos;Sewer Lateral Compliance Certificate&apos;, ISBLANK(TEXT(MUSW__Permit2__r.SSF_Repairs_Required__c)),  Text(MUSW__Completed_Action__c) =&apos;Approved&apos;,ISCHANGED(MUSW__Completed_Action__c) )</errorConditionFormula>
+    <errorMessage>Repairs Required field must be set on the permit to close the Video Review</errorMessage>
+</ValidationRule>

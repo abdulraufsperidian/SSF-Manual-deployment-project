@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_SubType__c</fullName>
+    <description>Rauf: 21July25: Created for Planning Application Residential</description>
+    <label>Application SubType</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>CEBO_Application_Sub_Types</valueSetName>
+    </valueSet>
+</CustomField>

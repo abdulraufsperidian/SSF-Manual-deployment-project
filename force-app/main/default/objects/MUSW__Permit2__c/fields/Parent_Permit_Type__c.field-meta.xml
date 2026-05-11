@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parent_Permit_Type__c</fullName>
+    <description>Rauf : 08-May-2025 : for story 42826</description>
+    <label>Parent Permit Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OTC Permit</fullName>
+                <default>false</default>
+                <label>OTC Permit</label>
+            </value>
+            <value>
+                <fullName>Building</fullName>
+                <default>false</default>
+                <label>Building</label>
+            </value>
+            <value>
+                <fullName>Engineering</fullName>
+                <default>false</default>
+                <label>Engineering</label>
+            </value>
+            <value>
+                <fullName>Mapping</fullName>
+                <default>false</default>
+                <label>Mapping</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Recreation</fullName>
+                <default>false</default>
+                <label>Parks &amp; Recreation</label>
+            </value>
+            <value>
+                <fullName>City Clerk</fullName>
+                <default>false</default>
+                <label>City Clerk</label>
+            </value>
+            <value>
+                <fullName>City Manager</fullName>
+                <default>false</default>
+                <label>City Manager</label>
+            </value>
+            <value>
+                <fullName>Police Department</fullName>
+                <default>false</default>
+                <label>Police Department</label>
+            </value>
+            <value>
+                <fullName>Revision</fullName>
+                <default>false</default>
+                <label>Revision</label>
+            </value>
+            <value>
+                <fullName>Engineering - Encroachment</fullName>
+                <default>false</default>
+                <label>Engineering - Encroachment</label>
+            </value>
+            <value>
+                <fullName>Engineering - Sewer Lateral</fullName>
+                <default>false</default>
+                <label>Engineering - Sewer Lateral</label>
+            </value>
+            <value>
+                <fullName>Engineering - Dig Once</fullName>
+                <default>false</default>
+                <label>Engineering - Dig Once</label>
+            </value>
+            <value>
+                <fullName>Engineering - Land Work</fullName>
+                <default>false</default>
+                <label>Engineering - Land Work</label>
+            </value>
+            <value>
+                <fullName>Engineering - Transportation</fullName>
+                <default>false</default>
+                <label>Engineering - Transportation</label>
+            </value>
+            <value>
+                <fullName>Engineering - Mapping</fullName>
+                <default>false</default>
+                <label>Engineering - Mapping</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Building_Permit</fullName>
+        <default>false</default>
+        <label>Building Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Trade_Permit</fullName>
+        <default>false</default>
+        <label>Trade Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Quick_Permit</fullName>
+        <default>false</default>
+        <label>Quick Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>CEBO_Staff_Review_Approval</fullName>
+        <default>false</default>
+        <label>Staff Review Approval</label>
+    </customValue>
+    <customValue>
+        <fullName>CEBO_Hearing</fullName>
+        <default>false</default>
+        <label>Hearing</label>
+    </customValue>
+    <customValue>
+        <fullName>CEBO_Permit_Inspection</fullName>
+        <default>false</default>
+        <label>Permit Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>CEBO_Code_Enforcement_Inspection</fullName>
+        <default>false</default>
+        <label>Code Enforcement Inspection</label>
+    </customValue>
+    <customValue>
+        <fullName>Restaurant</fullName>
+        <default>false</default>
+        <label>Restaurant</label>
+    </customValue>
+    <customValue>
+        <fullName>OTC_Permit</fullName>
+        <default>false</default>
+        <label>OTC Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial_Building</fullName>
+        <default>false</default>
+        <label>Commercial Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Residential_Building</fullName>
+        <default>false</default>
+        <label>Residential Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Building_Photo_Specific</fullName>
+        <default>false</default>
+        <label>Building Photo Specific</label>
+    </customValue>
+    <customValue>
+        <fullName>Building_Permit_revision</fullName>
+        <default>false</default>
+        <label>Building Permit revision</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire_Permit</fullName>
+        <default>false</default>
+        <label>Fire Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Pre_Application_Review</fullName>
+        <default>false</default>
+        <label>Pre Application Review</label>
+    </customValue>
+    <customValue>
+        <fullName>Residential</fullName>
+        <default>false</default>
+        <label>Residential</label>
+    </customValue>
+    <customValue>
+        <fullName>Photovoltaic</fullName>
+        <default>false</default>
+        <label>Photovoltaic</label>
+    </customValue>
+    <customValue>
+        <fullName>Building_Photovoltaic</fullName>
+        <default>false</default>
+        <label>Building Photovoltaic</label>
+    </customValue>
+    <customValue>
+        <fullName>Easement</fullName>
+        <default>false</default>
+        <label>Easement</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire_Permit_revision</fullName>
+        <default>false</default>
+        <label>Fire Permit revision</label>
+    </customValue>
+    <customValue>
+        <fullName>Engineering_Agreement</fullName>
+        <default>false</default>
+        <label>Engineering Agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Final_Parcel_Map</fullName>
+        <default>false</default>
+        <label>Final/Parcel Map</label>
+    </customValue>
+    <customValue>
+        <fullName>Tentative_Map_Extension</fullName>
+        <default>false</default>
+        <label>Tentative Map Extension</label>
+    </customValue>
+    <customValue>
+        <fullName>Lot_Line_Adjustment</fullName>
+        <default>false</default>
+        <label>Lot Line Adjustment</label>
+    </customValue>
+    <customValue>
+        <fullName>Property_Merger</fullName>
+        <default>false</default>
+        <label>Property Merger</label>
+    </customValue>
+    <customValue>
+        <fullName>Outside_Service_Agreement</fullName>
+        <default>false</default>
+        <label>Outside Service Agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Major_Encroachment</fullName>
+        <default>false</default>
+        <label>Major Encroachment</label>
+    </customValue>
+    <customValue>
+        <fullName>Non_Residential</fullName>
+        <default>false</default>
+        <label>Non-Residential</label>
+    </customValue>
+    <customValue>
+        <fullName>Cannabis</fullName>
+        <default>false</default>
+        <label>Cannabis</label>
+    </customValue>
+    <customValue>
+        <fullName>Wireless_Facility</fullName>
+        <default>false</default>
+        <label>Wireless Facility</label>
+    </customValue>
+    <customValue>
+        <fullName>Zoning_Verification_Letter</fullName>
+        <default>false</default>
+        <label>Zoning Verification Letter</label>
+    </customValue>
+    <customValue>
+        <fullName>Sign</fullName>
+        <default>false</default>
+        <label>Sign</label>
+    </customValue>
+    <customValue>
+        <fullName>Miscellaneous</fullName>
+        <default>false</default>
+        <label>Miscellaneous</label>
+    </customValue>
+    <customValue>
+        <fullName>Minor_Encroachment</fullName>
+        <default>false</default>
+        <label>Minor Encroachment</label>
+    </customValue>
+    <customValue>
+        <fullName>Potholing</fullName>
+        <default>false</default>
+        <label>Potholing</label>
+    </customValue>
+    <customValue>
+        <fullName>Revocable</fullName>
+        <default>false</default>
+        <label>Revocable</label>
+    </customValue>
+    <customValue>
+        <fullName>Sewer_Laterals_Repair</fullName>
+        <default>false</default>
+        <label>Sewer Laterals Repair</label>
+    </customValue>
+    <customValue>
+        <fullName>Small_Cell_Tower</fullName>
+        <default>false</default>
+        <label>Small Cell Tower</label>
+    </customValue>
+    <customValue>
+        <fullName>Utility_Services</fullName>
+        <default>false</default>
+        <label>Utility Services</label>
+    </customValue>
+    <customValue>
+        <fullName>Tiebacks</fullName>
+        <default>false</default>
+        <label>Tiebacks</label>
+    </customValue>
+    <customValue>
+        <fullName>Storage_Containers</fullName>
+        <default>false</default>
+        <label>Storage Containers</label>
+    </customValue>
+    <customValue>
+        <fullName>Private_Event_Permit</fullName>
+        <default>false</default>
+        <label>Private Event Permit</label>
+    </customValue>
+    <masterLabel>Object Record Types</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

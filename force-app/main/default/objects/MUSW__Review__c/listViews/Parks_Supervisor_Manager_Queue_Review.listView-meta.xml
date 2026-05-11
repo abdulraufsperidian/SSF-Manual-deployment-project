@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Parks_Supervisor_Manager_Queue_Review</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Parks Supervisor Manager Queue</label>
+    <queue>Parks_Supervisor_Manager_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

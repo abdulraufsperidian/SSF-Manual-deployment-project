@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Type__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Scope of the inspection activity to be done.</description>
+    <label>Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Electrical Inspection</fullName>
+                <default>false</default>
+                <label>Electrical Inspection</label>
+            </value>
+            <value>
+                <fullName>Initial Inspection</fullName>
+                <default>false</default>
+                <label>Initial Inspection</label>
+            </value>
+            <value>
+                <fullName>Re-Inspection</fullName>
+                <default>false</default>
+                <label>Re-Inspection</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Final Building</fullName>
+                <default>false</default>
+                <label>Final Building</label>
+            </value>
+            <value>
+                <fullName>Final Electrical</fullName>
+                <default>false</default>
+                <label>Final Electrical</label>
+            </value>
+            <value>
+                <fullName>Final Plumbing</fullName>
+                <default>false</default>
+                <label>Final Plumbing</label>
+            </value>
+            <value>
+                <fullName>Framing</fullName>
+                <default>false</default>
+                <label>Framing</label>
+            </value>
+            <value>
+                <fullName>Mechanical</fullName>
+                <default>false</default>
+                <label>Mechanical</label>
+            </value>
+            <value>
+                <fullName>Plumbing</fullName>
+                <default>false</default>
+                <label>Plumbing</label>
+            </value>
+            <value>
+                <fullName>Rough-In Electrical</fullName>
+                <default>false</default>
+                <label>Rough-In Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough-In Mechanical</fullName>
+                <default>false</default>
+                <label>Rough-In Mechanical</label>
+            </value>
+            <value>
+                <fullName>Rough-In Plumbing</fullName>
+                <default>false</default>
+                <label>Rough-In Plumbing</label>
+            </value>
+            <value>
+                <fullName>Grading</fullName>
+                <default>false</default>
+                <label>Grading</label>
+            </value>
+            <value>
+                <fullName>Insulation</fullName>
+                <default>false</default>
+                <label>Insulation</label>
+            </value>
+            <value>
+                <fullName>Drywall</fullName>
+                <default>false</default>
+                <label>Drywall</label>
+            </value>
+            <value>
+                <fullName>Final Mechanical</fullName>
+                <default>false</default>
+                <label>Final Mechanical</label>
+            </value>
+            <value>
+                <fullName>Certificate of Occupancy Inspection</fullName>
+                <default>false</default>
+                <label>Certificate of Occupancy Inspection</label>
+            </value>
+            <value>
+                <fullName>Site</fullName>
+                <default>false</default>
+                <label>Site</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Roof In-Progress</fullName>
+                <default>false</default>
+                <label>Roof In-Progress</label>
+            </value>
+            <value>
+                <fullName>Building Final</fullName>
+                <default>false</default>
+                <label>Building Final</label>
+            </value>
+            <value>
+                <fullName>Overlay Pre-inspection</fullName>
+                <default>false</default>
+                <label>Overlay Pre-inspection</label>
+            </value>
+            <value>
+                <fullName>Roof Nailing</fullName>
+                <default>false</default>
+                <label>Roof Nailing</label>
+            </value>
+            <value>
+                <fullName>Underground Plumbing</fullName>
+                <default>false</default>
+                <label>Underground Plumbing</label>
+            </value>
+            <value>
+                <fullName>Underground Electrical</fullName>
+                <default>false</default>
+                <label>Underground Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough Frame</fullName>
+                <default>false</default>
+                <label>Rough Frame</label>
+            </value>
+            <value>
+                <fullName>Rough Mechanical</fullName>
+                <default>false</default>
+                <label>Rough Mechanical</label>
+            </value>
+            <value>
+                <fullName>Rough Electrical</fullName>
+                <default>false</default>
+                <label>Rough Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough Plumbing</fullName>
+                <default>false</default>
+                <label>Rough Plumbing</label>
+            </value>
+            <value>
+                <fullName>Pre-Inspection</fullName>
+                <default>false</default>
+                <label>Pre-Inspection</label>
+            </value>
+            <value>
+                <fullName>Rough Framing</fullName>
+                <default>false</default>
+                <label>Rough Framing</label>
+            </value>
+            <value>
+                <fullName>Aboveground Rough-in Inspection</fullName>
+                <default>false</default>
+                <label>Aboveground Rough-in Inspection</label>
+            </value>
+            <value>
+                <fullName>Hydrostatic/Pneumatic Pressure Test</fullName>
+                <default>false</default>
+                <label>Hydrostatic/Pneumatic Pressure Test</label>
+            </value>
+            <value>
+                <fullName>Fire Final</fullName>
+                <default>false</default>
+                <label>Fire Final</label>
+            </value>
+            <value>
+                <fullName>Equipment &amp; Anchoring</fullName>
+                <default>false</default>
+                <label>Equipment &amp; Anchoring</label>
+            </value>
+            <value>
+                <fullName>Piping Rough-in</fullName>
+                <default>false</default>
+                <label>Piping Rough-in</label>
+            </value>
+            <value>
+                <fullName>Pressure Rest</fullName>
+                <default>false</default>
+                <label>Pressure Rest</label>
+            </value>
+            <value>
+                <fullName>Acceptance Test</fullName>
+                <default>false</default>
+                <label>Acceptance Test</label>
+            </value>
+            <value>
+                <fullName>Pressure Test</fullName>
+                <default>false</default>
+                <label>Pressure Test</label>
+            </value>
+            <value>
+                <fullName>Rough-In</fullName>
+                <default>false</default>
+                <label>Rough-In</label>
+            </value>
+            <value>
+                <fullName>Functional Test</fullName>
+                <default>false</default>
+                <label>Functional Test</label>
+            </value>
+            <value>
+                <fullName>Equipment Location/Detection system</fullName>
+                <default>false</default>
+                <label>Equipment Location/Detection system</label>
+            </value>
+            <value>
+                <fullName>System/Device Installation</fullName>
+                <default>false</default>
+                <label>System/Device Installation</label>
+            </value>
+            <value>
+                <fullName>Flush</fullName>
+                <default>false</default>
+                <label>Flush</label>
+            </value>
+            <value>
+                <fullName>Leak/Pressure Test</fullName>
+                <default>false</default>
+                <label>Leak/Pressure Test</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>Storage Cabinets/Control Areas</fullName>
+                <default>false</default>
+                <label>Storage Cabinets/Control Areas</label>
+            </value>
+            <value>
+                <fullName>Racking</fullName>
+                <default>false</default>
+                <label>Racking</label>
+            </value>
+            <value>
+                <fullName>Piping, Protection &amp; Restraints</fullName>
+                <default>false</default>
+                <label>Piping, Protection &amp; Restraints</label>
+            </value>
+            <value>
+                <fullName>Setup</fullName>
+                <default>false</default>
+                <label>Setup</label>
+            </value>
+            <value>
+                <fullName>Engineering Final</fullName>
+                <default>false</default>
+                <label>Engineering Final</label>
+            </value>
+            <value>
+                <fullName>Pre Construction Meeting</fullName>
+                <default>false</default>
+                <label>Pre Construction Meeting</label>
+            </value>
+            <value>
+                <fullName>Encroachment Inspection</fullName>
+                <default>false</default>
+                <label>Encroachment Inspection</label>
+            </value>
+            <value>
+                <fullName>Above Rough-in Inspection</fullName>
+                <default>false</default>
+                <label>Above Rough-in Inspection</label>
+            </value>
+            <value>
+                <fullName>Maintenance Department Inspections</fullName>
+                <default>false</default>
+                <label>Maintenance Department Inspections</label>
+            </value>
+            <value>
+                <fullName>Animal Permit Inspection</fullName>
+                <default>false</default>
+                <label>Animal Permit Inspection</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 1</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 1</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 2</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 2</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 3</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 3</label>
+            </value>
+            <value>
+                <fullName>Annual Fire Operational Use Inspection</fullName>
+                <default>false</default>
+                <label>Annual Fire Operational Use Inspection</label>
+            </value>
+            <value>
+                <fullName>Transferred</fullName>
+                <default>false</default>
+                <label>Transferred</label>
+            </value>
+            <value>
+                <fullName>WQC Final</fullName>
+                <default>false</default>
+                <label>WQC Final</label>
+            </value>
+            <value>
+                <fullName>Gas Test</fullName>
+                <default>false</default>
+                <label>Gas Test</label>
+            </value>
+            <value>
+                <fullName>Gas Piping</fullName>
+                <default>false</default>
+                <label>Gas Piping</label>
+            </value>
+            <value>
+                <fullName>Elec Meter Release</fullName>
+                <default>false</default>
+                <label>Elec Meter Release</label>
+            </value>
+            <value>
+                <fullName>Waterproofing</fullName>
+                <default>false</default>
+                <label>Waterproofing</label>
+            </value>
+            <value>
+                <fullName>Ext Shear</fullName>
+                <default>false</default>
+                <label>Ext Shear</label>
+            </value>
+            <value>
+                <fullName>Gas Meter Release</fullName>
+                <default>false</default>
+                <label>Gas Meter Release</label>
+            </value>
+            <value>
+                <fullName>Planning Final</fullName>
+                <default>false</default>
+                <label>Planning Final</label>
+            </value>
+            <value>
+                <fullName>Partial Final</fullName>
+                <default>false</default>
+                <label>Partial Final</label>
+            </value>
+            <value>
+                <fullName>PD Final</fullName>
+                <default>false</default>
+                <label>PD Final</label>
+            </value>
+            <value>
+                <fullName>Smoke Detector</fullName>
+                <default>false</default>
+                <label>Smoke Detector</label>
+            </value>
+            <value>
+                <fullName>ENERGY STORAGE SYSTEM</fullName>
+                <default>false</default>
+                <label>ENERGY STORAGE SYSTEM</label>
+            </value>
+            <value>
+                <fullName>Floor Finishing</fullName>
+                <default>false</default>
+                <label>Floor Finishing</label>
+            </value>
+            <value>
+                <fullName>Carnivals</fullName>
+                <default>false</default>
+                <label>Carnivals</label>
+            </value>
+            <value>
+                <fullName>Misc Inspection</fullName>
+                <default>false</default>
+                <label>Misc Inspection</label>
+            </value>
+            <value>
+                <fullName>Rebar Installation</fullName>
+                <default>false</default>
+                <label>Rebar Installation</label>
+            </value>
+            <value>
+                <fullName>B Occupancy</fullName>
+                <default>false</default>
+                <label>B Occupancy</label>
+            </value>
+            <value>
+                <fullName>Fire Pre Inspection</fullName>
+                <default>false</default>
+                <label>Fire Pre Inspection</label>
+            </value>
+            <value>
+                <fullName>Lathe</fullName>
+                <default>false</default>
+                <label>Lathe</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

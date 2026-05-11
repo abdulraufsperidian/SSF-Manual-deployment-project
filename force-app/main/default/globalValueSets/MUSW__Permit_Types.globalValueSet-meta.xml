@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Furnace Replacement (OTC)</fullName>
+        <default>false</default>
+        <label>Furnace Replacement (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Water Heater (OTC)</fullName>
+        <default>false</default>
+        <label>Water Heater (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Bathroom Update No Walls Moving (OTC)</fullName>
+        <default>false</default>
+        <label>Bathroom Update No Walls Moving (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Kitchen Update No Walls Moving (OTC)</fullName>
+        <default>false</default>
+        <label>Kitchen Update No Walls Moving (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>SolarAPP (OTC)</fullName>
+        <default>false</default>
+        <label>SolarAPP (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>EV Charger (OTC)</fullName>
+        <default>false</default>
+        <label>EV Charger (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Garage Door (OTC)</fullName>
+        <default>false</default>
+        <label>Garage Door (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Service Upgrade (OTC)</fullName>
+        <default>false</default>
+        <label>Service Upgrade (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Windows (OTC)</fullName>
+        <default>false</default>
+        <label>Windows (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Siding (OTC)</fullName>
+        <default>false</default>
+        <label>Siding (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Reroof (OTC)</fullName>
+        <default>false</default>
+        <label>Reroof (OTC)</label>
+    </customValue>
+    <customValue>
+        <fullName>Commercial Building</fullName>
+        <default>false</default>
+        <label>Commercial Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Residential Building</fullName>
+        <default>false</default>
+        <label>Residential Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Photovoltaic</fullName>
+        <default>false</default>
+        <label>Photovoltaic</label>
+    </customValue>
+    <customValue>
+        <fullName>Building Permit Revision</fullName>
+        <default>false</default>
+        <label>Building Permit Revision</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Construction</fullName>
+        <default>false</default>
+        <label>Fire Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Easement</fullName>
+        <default>false</default>
+        <label>Easement</label>
+    </customValue>
+    <customValue>
+        <fullName>Engineering Agreement</fullName>
+        <default>false</default>
+        <label>Engineering Agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Final/Parcel Map</fullName>
+        <default>false</default>
+        <label>Final/Parcel Map</label>
+    </customValue>
+    <customValue>
+        <fullName>Lot Line Adjustment</fullName>
+        <default>false</default>
+        <label>Lot Line Adjustment</label>
+    </customValue>
+    <customValue>
+        <fullName>Outside Service Agreement</fullName>
+        <default>false</default>
+        <label>Outside Service Agreement</label>
+    </customValue>
+    <customValue>
+        <fullName>Property Merger</fullName>
+        <default>false</default>
+        <label>Property Merger</label>
+    </customValue>
+    <customValue>
+        <fullName>Tentative Map Extension</fullName>
+        <default>false</default>
+        <label>Tentative Map Extension</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire Permit revision</fullName>
+        <default>false</default>
+        <label>Fire Permit revision</label>
+    </customValue>
+    <customValue>
+        <fullName>Major Encroachment</fullName>
+        <default>false</default>
+        <label>Major Encroachment</label>
+    </customValue>
+    <customValue>
+        <fullName>Miscellaneous</fullName>
+        <default>false</default>
+        <label>Miscellaneous</label>
+    </customValue>
+    <customValue>
+        <fullName>Minor Encroachment</fullName>
+        <default>false</default>
+        <label>Minor Encroachment</label>
+    </customValue>
+    <customValue>
+        <fullName>Potholing</fullName>
+        <default>false</default>
+        <label>Potholing</label>
+    </customValue>
+    <customValue>
+        <fullName>Revocable</fullName>
+        <default>false</default>
+        <label>Revocable</label>
+    </customValue>
+    <customValue>
+        <fullName>Sewer Laterals Repair</fullName>
+        <default>false</default>
+        <label>Sewer Laterals Repair</label>
+    </customValue>
+    <customValue>
+        <fullName>Small Cell Tower</fullName>
+        <default>false</default>
+        <label>Small Cell Tower</label>
+    </customValue>
+    <customValue>
+        <fullName>Utility Services</fullName>
+        <default>false</default>
+        <label>Utility Services</label>
+    </customValue>
+    <customValue>
+        <fullName>Tiebacks</fullName>
+        <default>false</default>
+        <label>Tiebacks</label>
+    </customValue>
+    <customValue>
+        <fullName>Storage Containers</fullName>
+        <default>false</default>
+        <label>Storage Containers</label>
+    </customValue>
+    <customValue>
+        <fullName>Private Event Permit</fullName>
+        <default>false</default>
+        <label>Private Event Permit</label>
+    </customValue>
+    <customValue>
+        <fullName>Building Residential</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Building Residential</label>
+    </customValue>
+    <customValue>
+        <fullName>Sign</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Sign</label>
+    </customValue>
+    <customValue>
+        <fullName>Grading</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Grading</label>
+    </customValue>
+    <customValue>
+        <fullName>Fire</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Fire</label>
+    </customValue>
+    <customValue>
+        <fullName>Water Heater Replacement</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Water Heater Replacement</label>
+    </customValue>
+    <customValue>
+        <fullName>Electrical</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Electrical</label>
+    </customValue>
+    <customValue>
+        <fullName>Building</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Building</label>
+    </customValue>
+    <customValue>
+        <fullName>Demolition</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Demolition</label>
+    </customValue>
+    <customValue>
+        <fullName>Building Commercial</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Building Commercial</label>
+    </customValue>
+    <customValue>
+        <fullName>Mechanical</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Mechanical</label>
+    </customValue>
+    <customValue>
+        <fullName>Plumbing</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Plumbing</label>
+    </customValue>
+    <customValue>
+        <fullName>Solar</fullName>
+        <default>false</default>
+        <isActive>false</isActive>
+        <label>Solar</label>
+    </customValue>
+    <masterLabel>Permit Types</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

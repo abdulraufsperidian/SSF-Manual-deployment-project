@@ -1,0 +1,1057 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>64.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <assignments>
+        <name>Assign_Record_Type_Name</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Commercial Building</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Agreement</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Engineering Agreement</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Easement</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Easement</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_FinalMap</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Final/Parcel Map</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Fire</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Fire Permit</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_LotLineAdj</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Lot Line Adjustment</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Major_Encroachment</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Major Encroachment</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Minor_Encroachment</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Minor Encroachment</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Miscellaneous</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Miscellaneous</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_OSA</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Outside Service Agreement</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Photovoltaic</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Photovoltaic</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Potholing</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Potholing</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_PropertyMerger</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Property Merger</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Residential</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Residential Building</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Revocable</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Revocable</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Sewer_Lateral</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Sewer Laterals Repair</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_SmallCellTower</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Small Cell Tower</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_StorageContainers</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Storage Containers</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_Tiebacks</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Tiebacks</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_TME</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Tentative Map Extension</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assign_Record_Type_Name_UtilityServices</name>
+        <label>Assign Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Utility Services</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Assigning_Record_Type_Name</name>
+        <label>Assigning Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>OTC Permit</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Police_Assigning_Record_Type_Name</name>
+        <label>Assigning Record Type Name</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>RecordTypeName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Private Event Permit</stringValue>
+            </value>
+        </assignmentItems>
+        <connector>
+            <targetReference>Get_RecordType_Based_on_Selected_Pick_list</targetReference>
+        </connector>
+    </assignments>
+    <assignments>
+        <name>Record_type_Assignment</name>
+        <label>Record type Assignment</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignmentItems>
+            <assignToReference>Record_Type_Developer_Name</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_RecordType_Based_on_Selected_Pick_list.DeveloperName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Record_Type_Name</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>RecordTypeName</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Permit.RecordTypeId</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_RecordType_Based_on_Selected_Pick_list.Id</elementReference>
+            </value>
+        </assignmentItems>
+        <assignmentItems>
+            <assignToReference>Record_Type_Id</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <elementReference>Get_RecordType_Based_on_Selected_Pick_list.Id</elementReference>
+            </value>
+        </assignmentItems>
+    </assignments>
+    <decisions>
+        <name>Check_Parent_Permit_Types_or_Types</name>
+        <label>Check Parent Permit Types or Types</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>OTC_Permit_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>OTC Permit</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assigning_Record_Type_Name</targetReference>
+            </connector>
+            <label>OTC Permit Path</label>
+        </rules>
+        <rules>
+            <name>Commercial_Building_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Building</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Commercial Building</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name</targetReference>
+            </connector>
+            <label>Commercial Building Path</label>
+        </rules>
+        <rules>
+            <name>Residential_Building_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Building</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Residential Building</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Residential</targetReference>
+            </connector>
+            <label>Residential Building Path</label>
+        </rules>
+        <rules>
+            <name>Photovoltaic_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Building</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Photovoltaic</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Photovoltaic</targetReference>
+            </connector>
+            <label>Photovoltaic Path</label>
+        </rules>
+        <rules>
+            <name>Fire_Permit_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Fire</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Fire Construction</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Fire</targetReference>
+            </connector>
+            <label>Fire Permit Path</label>
+        </rules>
+        <rules>
+            <name>If_Easement_Permit</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Easement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Easement</targetReference>
+            </connector>
+            <label>If Easement Permit</label>
+        </rules>
+        <rules>
+            <name>If_Engineering_Agreement_Permit</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering Agreement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Agreement</targetReference>
+            </connector>
+            <label>If Engineering Agreement Permit</label>
+        </rules>
+        <rules>
+            <name>If_Final_Parcel_Map_Permit</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Final/Parcel Map</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_FinalMap</targetReference>
+            </connector>
+            <label>If Final/Parcel Map Permit</label>
+        </rules>
+        <rules>
+            <name>If_Outside_Service_Agreement</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Outside Service Agreement</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_OSA</targetReference>
+            </connector>
+            <label>If Outside Service Agreement</label>
+        </rules>
+        <rules>
+            <name>If_Tentative_Map_Extension</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Tentative Map Extension</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_TME</targetReference>
+            </connector>
+            <label>If Tentative Map Extension</label>
+        </rules>
+        <rules>
+            <name>If_Lot_Line_Adjustment</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Lot Line Adjustment</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_LotLineAdj</targetReference>
+            </connector>
+            <label>If Lot Line Adjustment</label>
+        </rules>
+        <rules>
+            <name>If_Property_Merger</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Mapping</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Property Merger</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_PropertyMerger</targetReference>
+            </connector>
+            <label>If Property Merger</label>
+        </rules>
+        <rules>
+            <name>If_Major_Encroachment</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Major Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Major_Encroachment</targetReference>
+            </connector>
+            <label>If Major Encroachment</label>
+        </rules>
+        <rules>
+            <name>If_Miscellaneous</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Miscellaneous</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Miscellaneous</targetReference>
+            </connector>
+            <label>If Miscellaneous</label>
+        </rules>
+        <rules>
+            <name>If_Minor_Encroachment</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Minor Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Minor_Encroachment</targetReference>
+            </connector>
+            <label>If Minor Encroachment</label>
+        </rules>
+        <rules>
+            <name>If_Potholing</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Potholing</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Potholing</targetReference>
+            </connector>
+            <label>If Potholing</label>
+        </rules>
+        <rules>
+            <name>If_Revocable</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Revocable</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Revocable</targetReference>
+            </connector>
+            <label>If Revocable</label>
+        </rules>
+        <rules>
+            <name>If_Sewer_Laterals_Repair</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Sewer Laterals Repair</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Sewer_Lateral</targetReference>
+            </connector>
+            <label>If Sewer Laterals Repair</label>
+        </rules>
+        <rules>
+            <name>If_Small_Cell_Tower</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Small Cell Tower</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_SmallCellTower</targetReference>
+            </connector>
+            <label>If Small Cell Tower</label>
+        </rules>
+        <rules>
+            <name>If_Tiebacks</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Tiebacks</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_Tiebacks</targetReference>
+            </connector>
+            <label>If Tiebacks</label>
+        </rules>
+        <rules>
+            <name>If_Utility_Services</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Utility Services</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_UtilityServices</targetReference>
+            </connector>
+            <label>If Utility Services</label>
+        </rules>
+        <rules>
+            <name>If_Storage_Containers</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Engineering - Encroachment</stringValue>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Permit.MUSW__Type2__c</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Storage Containers</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Assign_Record_Type_Name_StorageContainers</targetReference>
+            </connector>
+            <label>If Storage Containers</label>
+        </rules>
+        <rules>
+            <name>Police_Path</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>parentTypeInput</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <stringValue>Police Department</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Police_Assigning_Record_Type_Name</targetReference>
+            </connector>
+            <label>Police Path</label>
+        </rules>
+    </decisions>
+    <description>Umema: Created to check record types.
+Rauf: 22-08-2025: added lot line adj &amp; property Merger record type.
+Added police department</description>
+    <environments>Default</environments>
+    <interviewLabel>SSF - Record Type Checks Sub Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>SSF - Record Type Checks Sub Flow</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordCreates>
+        <name>Create_SOQL_Event_Log</name>
+        <label>Create SOQL Event Log</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <inputAssignments>
+            <field>MUSW__MessageLong__c</field>
+            <value>
+                <elementReference>$Flow.FaultMessage</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>MUSW__Message__c</field>
+            <value>
+                <stringValue>Failed SSF_Record_Type_Checks_Sub_Flow</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>MUSW__Severity__c</field>
+            <value>
+                <stringValue>ERROR</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>MUSW__Time_Stamp__c</field>
+            <value>
+                <elementReference>$Flow.CurrentDate</elementReference>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>MUSW__Type__c</field>
+            <value>
+                <stringValue>SOQL</stringValue>
+            </value>
+        </inputAssignments>
+        <inputAssignments>
+            <field>MUSW__User__c</field>
+            <value>
+                <elementReference>$User.Id</elementReference>
+            </value>
+        </inputAssignments>
+        <object>MUSW__EventLog__c</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordCreates>
+    <recordLookups>
+        <name>Get_RecordType_Based_on_Selected_Pick_list</name>
+        <label>Get RecordType Based on Selected Pick list</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Record_type_Assignment</targetReference>
+        </connector>
+        <faultConnector>
+            <targetReference>Create_SOQL_Event_Log</targetReference>
+        </faultConnector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>RecordTypeName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>SobjectType</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>MUSW__Permit2__c</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>RecordType</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Parent_Permit_Types_or_Types</targetReference>
+        </connector>
+    </start>
+    <status>Active</status>
+    <variables>
+        <name>parentTypeInput</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>Permit</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>MUSW__Permit2__c</objectType>
+    </variables>
+    <variables>
+        <name>Record_Type_Developer_Name</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>Record_Type_Id</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>Record_Type_Name</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>true</isOutput>
+    </variables>
+    <variables>
+        <name>RecordTypeName</name>
+        <dataType>String</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+    </variables>
+</Flow>

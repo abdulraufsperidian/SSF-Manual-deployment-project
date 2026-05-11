@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Permit_Parent_Type__c</fullName>
+    <description>Rauf: 2July25: for Submit_Revision</description>
+    <label>Permit Parent Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OTC Permit</fullName>
+                <default>false</default>
+                <label>OTC Permit</label>
+            </value>
+            <value>
+                <fullName>Building</fullName>
+                <default>false</default>
+                <label>Building</label>
+            </value>
+            <value>
+                <fullName>Engineering</fullName>
+                <default>false</default>
+                <label>Engineering</label>
+            </value>
+            <value>
+                <fullName>Mapping</fullName>
+                <default>false</default>
+                <label>Mapping</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Recreation</fullName>
+                <default>false</default>
+                <label>Parks &amp; Recreation</label>
+            </value>
+            <value>
+                <fullName>City Clerk</fullName>
+                <default>false</default>
+                <label>City Clerk</label>
+            </value>
+            <value>
+                <fullName>City Manager</fullName>
+                <default>false</default>
+                <label>City Manager</label>
+            </value>
+            <value>
+                <fullName>Police Department</fullName>
+                <default>false</default>
+                <label>Police Department</label>
+            </value>
+            <value>
+                <fullName>Revision</fullName>
+                <default>false</default>
+                <label>Revision</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

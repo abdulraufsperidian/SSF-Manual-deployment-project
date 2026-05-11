@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Subject_to_Tech_Fee__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>shibija:08-Oct-25:this fee is used for technology fee calculation</description>
+    <label>Subject to Tech Fee</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_cannot_be_changed</fullName>
+    <active>true</active>
+    <description>Umema: 26-Jan-2026: Created for Number Field Validation</description>
+    <errorConditionFormula>AND( ($Profile.Name = &apos;CEBO Customer Community Login&apos; || $Profile.Name = &apos;CEBO Platform&apos;), ISCHANGED( Name ) )</errorConditionFormula>
+    <errorDisplayField>Name</errorDisplayField>
+    <errorMessage>Number cannot be changed.</errorMessage>
+</ValidationRule>

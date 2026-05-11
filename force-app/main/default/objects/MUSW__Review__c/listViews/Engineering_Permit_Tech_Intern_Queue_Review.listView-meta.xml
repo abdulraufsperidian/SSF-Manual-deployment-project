@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engineering_Permit_Tech_Intern_Queue_Review</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Engineering Permit Tech &amp; Intern Queue</label>
+    <queue>Engineering_Permit_Tech_Intern_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

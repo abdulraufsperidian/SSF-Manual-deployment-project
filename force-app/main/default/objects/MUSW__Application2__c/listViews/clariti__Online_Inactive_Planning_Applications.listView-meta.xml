@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>clariti__Online_Inactive_Planning_Applications</fullName>
+    <columns>NAME</columns>
+    <columns>MUSW__Type2__c</columns>
+    <columns>CEBO_Sub_Type__c</columns>
+    <columns>SSF_Entitlement_Type__c</columns>
+    <columns>MUSW__Address__c</columns>
+    <columns>MUSW__Total_Balance__c</columns>
+    <columns>MUSW__Applicant__c</columns>
+    <columns>MUSW__Phase__c</columns>
+    <columns>MUSW__Status__c</columns>
+    <columns>CEBO_Final_Decision__c</columns>
+    <columns>MUSW__Decision_Date__c</columns>
+    <columns>Expiration_Date__c</columns>
+    <filterScope>Mine</filterScope>
+    <filters>
+        <field>CEBO_Stage__c</field>
+        <operation>equals</operation>
+        <value>Closed</value>
+    </filters>
+    <label>Online Inactive Planning Applications</label>
+</ListView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Cannot_be_scheduled_for_Expir</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND( Text(MUSW__Permit__r.MUSW__Status__c)=&apos;Expired&apos;,NOT(ISNULL( MUSW__Scheduled_Start_Date__c )), ISCHANGED( MUSW__Scheduled_Start_Date__c )  )</errorConditionFormula>
+    <errorMessage>Inspection cannot be scheduled for Expired Permits</errorMessage>
+</ValidationRule>

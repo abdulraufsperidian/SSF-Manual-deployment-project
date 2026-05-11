@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Plan Review</fullName>
+                <default>false</default>
+                <label>Plan Review</label>
+            </value>
+            <value>
+                <fullName>Admin Review</fullName>
+                <default>false</default>
+                <label>Admin Review</label>
+            </value>
+            <value>
+                <fullName>Final Review</fullName>
+                <default>false</default>
+                <label>Final Review</label>
+            </value>
+            <value>
+                <fullName>Completeness Review</fullName>
+                <default>false</default>
+                <label>Completeness Review</label>
+            </value>
+            <value>
+                <fullName>Building Plan Review</fullName>
+                <default>false</default>
+                <label>Building Plan Review</label>
+            </value>
+            <value>
+                <fullName>Zoning Plan Review</fullName>
+                <default>false</default>
+                <label>Zoning Plan Review</label>
+            </value>
+            <value>
+                <fullName>Fire Safety Plan Review</fullName>
+                <default>false</default>
+                <label>Fire Safety Plan Review</label>
+            </value>
+            <value>
+                <fullName>Environmental Impact Plan Review</fullName>
+                <default>false</default>
+                <label>Environmental Impact Plan Review</label>
+            </value>
+            <value>
+                <fullName>Electrical Plan Review</fullName>
+                <default>false</default>
+                <label>Electrical Plan Review</label>
+            </value>
+            <value>
+                <fullName>Mechanical Plan Review</fullName>
+                <default>false</default>
+                <label>Mechanical Plan Review</label>
+            </value>
+            <value>
+                <fullName>Plumbing Plan Review</fullName>
+                <default>false</default>
+                <label>Plumbing Plan Review</label>
+            </value>
+            <value>
+                <fullName>Accessibility Plan Review</fullName>
+                <default>false</default>
+                <label>Accessibility Plan Review</label>
+            </value>
+            <value>
+                <fullName>Site Development Plan Review</fullName>
+                <default>false</default>
+                <label>Site Development Plan Review</label>
+            </value>
+            <value>
+                <fullName>Structural Engineering Plan Review</fullName>
+                <default>false</default>
+                <label>Structural Engineering Plan Review</label>
+            </value>
+            <value>
+                <fullName>Energy Code Compliance Review</fullName>
+                <default>false</default>
+                <label>Energy Code Compliance Review</label>
+            </value>
+            <value>
+                <fullName>Initial Review</fullName>
+                <default>false</default>
+                <label>Initial Review</label>
+            </value>
+            <value>
+                <fullName>Building Initial Review</fullName>
+                <default>false</default>
+                <label>Building Initial Review</label>
+            </value>
+            <value>
+                <fullName>Police Plan Review</fullName>
+                <default>false</default>
+                <label>Police Plan Review</label>
+            </value>
+            <value>
+                <fullName>Water Quality Plan Review</fullName>
+                <default>false</default>
+                <label>Water Quality Plan Review</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Rec Plan Review</fullName>
+                <default>false</default>
+                <label>Parks &amp; Rec Plan Review</label>
+            </value>
+            <value>
+                <fullName>Fire Plan Review</fullName>
+                <default>false</default>
+                <label>Fire Plan Review</label>
+            </value>
+            <value>
+                <fullName>Engineering Plan Review</fullName>
+                <default>false</default>
+                <label>Engineering Plan Review</label>
+            </value>
+            <value>
+                <fullName>Planning Plan Review</fullName>
+                <default>false</default>
+                <label>Planning Plan Review</label>
+            </value>
+            <value>
+                <fullName>Building Final Review</fullName>
+                <default>false</default>
+                <label>Building Final Review</label>
+            </value>
+            <value>
+                <fullName>Planning Initial Review</fullName>
+                <default>false</default>
+                <label>Planning Initial Review</label>
+            </value>
+            <value>
+                <fullName>Building Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Building Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Fire Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Fire Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Engineering Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Engineering Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Planning Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Planning Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Police Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Police Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Rec Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Parks &amp; Rec Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Water Quality Pre-Application Review</fullName>
+                <default>false</default>
+                <label>Water Quality Pre-Application Review</label>
+            </value>
+            <value>
+                <fullName>Fire Initial Review</fullName>
+                <default>false</default>
+                <label>Fire Initial Review</label>
+            </value>
+            <value>
+                <fullName>Fire Final Review</fullName>
+                <default>false</default>
+                <label>Fire Final Review</label>
+            </value>
+            <value>
+                <fullName>Water Quality</fullName>
+                <default>false</default>
+                <label>Water Quality</label>
+            </value>
+            <value>
+                <fullName>Expedited Fire Plan Review</fullName>
+                <default>false</default>
+                <label>Expedited Fire Plan Review</label>
+            </value>
+            <value>
+                <fullName>Engineering Mapping Review</fullName>
+                <default>false</default>
+                <label>Engineering Mapping Review</label>
+            </value>
+            <value>
+                <fullName>City Attorney Review</fullName>
+                <default>false</default>
+                <label>City Attorney Review</label>
+            </value>
+            <value>
+                <fullName>Fire Mapping Review</fullName>
+                <default>false</default>
+                <label>Fire Mapping Review</label>
+            </value>
+            <value>
+                <fullName>Planning Mapping Review</fullName>
+                <default>false</default>
+                <label>Planning Mapping Review</label>
+            </value>
+            <value>
+                <fullName>LAFCO Review</fullName>
+                <default>false</default>
+                <label>LAFCO Review</label>
+            </value>
+            <value>
+                <fullName>Fire Stamping Review</fullName>
+                <default>false</default>
+                <label>Fire Stamping Review</label>
+            </value>
+            <value>
+                <fullName>Engineering Stamping Review</fullName>
+                <default>false</default>
+                <label>Engineering Stamping Review</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Rec Stamping Review</fullName>
+                <default>false</default>
+                <label>Parks &amp; Rec Stamping Review</label>
+            </value>
+            <value>
+                <fullName>CCC Review</fullName>
+                <default>false</default>
+                <label>CCC Review</label>
+            </value>
+            <value>
+                <fullName>Electrical Review</fullName>
+                <default>false</default>
+                <label>Electrical Review</label>
+            </value>
+            <value>
+                <fullName>Private Event Review</fullName>
+                <default>false</default>
+                <label>Private Event Review</label>
+            </value>
+            <value>
+                <fullName>Caltrans Review</fullName>
+                <default>false</default>
+                <label>Caltrans Review</label>
+            </value>
+            <value>
+                <fullName>Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Bingo</fullName>
+                <default>false</default>
+                <label>Bingo</label>
+            </value>
+            <value>
+                <fullName>Police Film Permit Review</fullName>
+                <default>false</default>
+                <label>Police Film Permit Review</label>
+            </value>
+            <value>
+                <fullName>Fire Film Permit Review</fullName>
+                <default>false</default>
+                <label>Fire Film Permit Review</label>
+            </value>
+            <value>
+                <fullName>Public Works Film Permit Review</fullName>
+                <default>false</default>
+                <label>Public Works Film Permit Review</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Recreation Film Permit Review</fullName>
+                <default>false</default>
+                <label>Parks &amp; Recreation Film Permit Review</label>
+            </value>
+            <value>
+                <fullName>Public Works Plan Review</fullName>
+                <default>false</default>
+                <label>Public Works Plan Review</label>
+            </value>
+            <value>
+                <fullName>Engineering Permits - Transportation Permit Review</fullName>
+                <default>false</default>
+                <label>Engineering Permits - Transportation Permit Review</label>
+            </value>
+            <value>
+                <fullName>TAC Field Review</fullName>
+                <default>false</default>
+                <label>TAC Field Review</label>
+            </value>
+            <value>
+                <fullName>Business License Review</fullName>
+                <default>false</default>
+                <label>Business License Review</label>
+            </value>
+            <value>
+                <fullName>Code Enforcement Review</fullName>
+                <default>false</default>
+                <label>Code Enforcement Review</label>
+            </value>
+            <value>
+                <fullName>Public Works and Land Development Review</fullName>
+                <default>false</default>
+                <label>Public Works and Land Development Review</label>
+            </value>
+            <value>
+                <fullName>Video Review</fullName>
+                <default>false</default>
+                <label>Video Review</label>
+            </value>
+            <value>
+                <fullName>Pending Repairs Review</fullName>
+                <default>false</default>
+                <label>Pending Repairs Review</label>
+            </value>
+            <value>
+                <fullName>Planning - Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Planning - Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Building - Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Building - Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Fire - Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Fire - Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Police - Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Police - Contractor Registration Review</label>
+            </value>
+            <value>
+                <fullName>Water Quality - Contractor Registration Review</fullName>
+                <default>false</default>
+                <label>Water Quality - Contractor Registration Review</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

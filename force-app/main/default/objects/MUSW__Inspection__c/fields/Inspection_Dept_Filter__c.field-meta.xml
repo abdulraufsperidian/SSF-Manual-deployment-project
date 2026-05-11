@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Inspection_Dept_Filter__c</fullName>
+    <description>VM 02Mar26-Created for 80237 to filter Inspections based on the department.</description>
+    <formula>OR(
+    AND(
+        OR(CONTAINS($UserRole.Name, &quot;Building&quot;), CONTAINS($UserRole.Name, &quot;OTC&quot;)), 
+        CONTAINS(TEXT(Department__c), &quot;Building&quot;)
+    ),
+    AND(CONTAINS($UserRole.Name, &quot;Fire&quot;), CONTAINS(TEXT(Department__c), &quot;Fire&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Engineering&quot;), CONTAINS(TEXT(Department__c), &quot;Engineering&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Code&quot;), CONTAINS(TEXT(Department__c), &quot;Code&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Planning&quot;), CONTAINS(TEXT(Department__c), &quot;Planning&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Third Party&quot;), CONTAINS(TEXT(Department__c), &quot;Third Party&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Police&quot;), CONTAINS(TEXT(Department__c), &quot;Police&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Clerk&quot;), CONTAINS(TEXT(Department__c), &quot;Clerk&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Manager&quot;), CONTAINS(TEXT(Department__c), &quot;Manager&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;PW&quot;), CONTAINS(TEXT(Department__c), &quot;PW&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Observer&quot;), CONTAINS(TEXT(Department__c), &quot;Observer&quot;)),
+    AND(CONTAINS($UserRole.Name, &quot;Parks&quot;), CONTAINS(TEXT(Department__c), &quot;Parks&quot;))
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Inspection Dept Filter</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

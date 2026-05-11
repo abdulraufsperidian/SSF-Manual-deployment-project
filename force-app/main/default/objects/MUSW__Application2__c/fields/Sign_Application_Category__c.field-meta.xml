@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sign_Application_Category__c</fullName>
+    <description>Rauf:17Sept: created for Sign application type</description>
+    <label>Sign Application Category</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Single Sign Application</fullName>
+                <default>false</default>
+                <label>Single Sign Application</label>
+            </value>
+            <value>
+                <fullName>New Master Sign Program</fullName>
+                <default>false</default>
+                <label>New Master Sign Program</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

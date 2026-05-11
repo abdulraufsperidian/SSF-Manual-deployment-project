@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Permit_Plywood_Deck__c</fullName>
+    <description>Rauf: 26/05/25: check if permit New Plywood Deck = Yes</description>
+    <externalId>false</externalId>
+    <label>Permit Plywood Deck</label>
+    <length>5</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

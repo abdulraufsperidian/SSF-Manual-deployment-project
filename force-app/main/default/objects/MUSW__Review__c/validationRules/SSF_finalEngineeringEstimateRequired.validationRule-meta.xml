@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_finalEngineeringEstimateRequired</fullName>
+    <active>true</active>
+    <description>shibija:15-Sep-25:Major Encroachment</description>
+    <errorConditionFormula>AND(ISNULL(MUSW__Permit2__r.SSF_Final_Engineer_s_Estimate__c), Text(MUSW__Type__c) =&apos;Final Review&apos;, Text(MUSW__Completed_Action__c)=&apos;Approved&apos;, Text(MUSW__Permit2__r.Parent_Permit_Type__c) =&apos;Engineering - Encroachment&apos;,TEXT(MUSW__Permit2__r.MUSW__Type2__c) &lt;&gt; &apos;Revocable&apos;,TEXT(MUSW__Permit2__r.MUSW__Type2__c) &lt;&gt; &apos;Engineering Agreement&apos;)</errorConditionFormula>
+    <errorMessage>Final Engineer&apos;s Estimate is required to approve Final Review</errorMessage>
+</ValidationRule>

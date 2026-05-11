@@ -1,0 +1,1493 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Application_Review</fullName>
+    <active>true</active>
+    <label>Application Review</label>
+    <picklistValues>
+        <picklist>Define_the_Purpose_of_the_Map_Lot_Line__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Application_Phases__c</picklist>
+        <values>
+            <fullName>Appeal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Fees</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Application_Statuses__c</picklist>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Application_Types__c</picklist>
+        <values>
+            <fullName>Beekeeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannabis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Outdoor Dining</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Term Vacation Rental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wireless Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Verification Letter</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Application_Phases__c</picklist>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issuance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issued</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Application_Statuses__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Application_Types__c</picklist>
+        <values>
+            <fullName>Annual Fire Operational Use Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Prevention Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered Licensed Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Title 19 Inspection Program</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Phases__c</picklist>
+        <values>
+            <fullName>Application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issued</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Statuses__c</picklist>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Types__c</picklist>
+        <values>
+            <fullName>Registered Licensed Contractor</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Object_Record_Types__c</picklist>
+        <values>
+            <fullName>Animal_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Beekeeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building_Photo_Specific</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBOContractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBO_Hearing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBO_Staff_Review_Approval</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannabis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Film_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire_Permit_revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lot_Line_Adjustment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non_Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OTC_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outside_Service_Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre_Application_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private_Event_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private_Outdoor_Dining</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property_Merger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered_Licensed_Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered_Licensed_Contractor_Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential_Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer_Lateral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short_Term_Vacation_Rental</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small_Cell_Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special_Event_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storage_Containers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tentative_Map_Extension</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiebacks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Traffic_Advisory_Committee_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility_Services</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wireless_Facility</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning_Verification_Letter</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Object_Types__c</picklist>
+        <values>
+            <fullName>MUSW%5F%5FApplication2%5F%5Fc</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FInspection%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Application_Phases__c</picklist>
+        <values>
+            <fullName>Advertisement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Certificate of Occupancy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Close Out</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Close Out Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Collocation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Finaled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Implementation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inspection_Animal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Issuance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ready to Execute</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ready to Issue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Inspection</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Application_Statuses__c</picklist>
+        <values>
+            <fullName>Active</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ready for Stamping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resubmission Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Application_Types__c</picklist>
+        <values>
+            <fullName>ANNUAL HIGH RISE BLD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Animal Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bathroom Update No Walls Moving %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Permit Revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commercial Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Dig Once</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>ENGINE INSPECTION</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EV Charger %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Easement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Permit Revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FIRE CLEARANCE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FIRE PREVENTION ANNU</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Film Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final%2FParcel Map</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Construction</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Operational</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Permit revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Furnace Replacement %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage Door %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Grading</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HIGHRISE ANNUAL</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HOME SAFETY INSPECTI</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hauling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitchen Update No Walls Moving %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lot Line Adjustment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Major Encroachment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minor Encroachment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Miscellaneous</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NEW BUSINESS OCCUPANCY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>NEW OCCUPANCY BUSINE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outside Service Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PREINSPECT DAY CARE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PREINSPECT RES CARE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Photovoltaic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potholing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Event Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Merger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Art Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R1 OCCUPANCY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R2 OCCUPANCY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R3%2E1 OCCUPANCY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>RES SMOKE DETECTOR</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reroof %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Revocable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SPECIAL ACTIVITY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Upgrade %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Lateral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Lateral 180-Day Extension</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Lateral Compliance Certificate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Laterals Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Siding %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Cell Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SolarAPP %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Event Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storage Containers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TITLE 19 5 YEAR PERM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tentative Map Extension</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiebacks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Traffic Advisory Committee Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transportation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tree Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>WELO</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Windows %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Application_Work_Types__c</picklist>
+        <values>
+            <fullName>400%2B Amp Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessory Structure - Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Automatic Fire-Extinguishing systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Automatic Sprinkler System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Compressed Gases</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cryogenic Fluids</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Demo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Emergency Responder Communication Coverage System %28ERCCS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Energy Storage Systems %28ESS%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fine Grading</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Alarm and Detection Systems and Related Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Pumps and Related Equipment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Flammable and Combustible Liquids</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fuel Cell Power Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gas Detection Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Gates and Barricades Across Fire Apparatus Access Roads</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Hazardous Materials</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>High-piled Combustible Storage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Industrial Ovens</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LP-Gas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Motor Vehicle Repair Rooms and Booths</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PV%2B ESS %26 Service Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PV%2B Energy Storage System</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PV%2B Service Upgrade</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Photovolataic</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plant Extraction Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Fire Hydrants</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Protected Tree</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Roof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Rough Grading</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Use</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slope Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Smoke Control and Smoke Exhaust Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Solar photovoltaic power systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Event Structure</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Spraying or Dipping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Standpipe Systems</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structure Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Membrane Structures and Tents</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Phases__c</picklist>
+        <values>
+            <fullName>Application</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cancelled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Field Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Implementation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Inspection</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Statuses__c</picklist>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Ready for Stamping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Resubmission Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Types__c</picklist>
+        <values>
+            <fullName>Animal Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bathroom Update No Walls Moving %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EV Charger %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Film Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Permit revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Furnace Replacement %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Garage Door %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Kitchen Update No Walls Moving %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Potholing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Reroof %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Revocable</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Service Upgrade %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Lateral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer Laterals Repair</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Siding %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Cell Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SolarAPP %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special Event Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Traffic Advisory Committee Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Windows %28OTC%29</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Work_Types__c</picklist>
+        <values>
+            <fullName>400%2B Amp Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessory Structure - Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Roof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slope Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structure Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Project_Statuses__c</picklist>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Queue_Assignment__c</picklist>
+        <values>
+            <fullName>Building_Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building_Permit_Tech_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CSG_Plan_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Code_Enforcement_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Default</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering_Encroachment_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering_Inspections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering_Land_Work_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering_Mapping_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering_Plan_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire_Inspectors</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire_Permit_Tech_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PD_Community_Relations_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PD_Planning_Crime_Prevention_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Recreation Inspections</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks_Rec_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks_Recreation_Plan_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning_Plan_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police_Plan_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public_Works_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer_Lateral_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TAC_Request_Queue</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water_Quality_Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Required_Skills__c</picklist>
+        <values>
+            <fullName>None</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Review_Type__c</picklist>
+        <values>
+            <fullName>Admin Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Agency Referrals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Appeal Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Electrical Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineering Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environment Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks %26 Rec Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parks Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planner Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planning Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Police Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Preliminary Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Public Works Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Site Plan Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Staff Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Completeness Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Compliance Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Mapping Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Quality Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Verification Letter Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SSF_Request_for_Expedited_Plan_Review__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

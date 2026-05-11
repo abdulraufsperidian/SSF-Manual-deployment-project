@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sign_Type_s__c</fullName>
+    <description>Rauf:17Sept: created for Sign application type</description>
+    <label>Sign Type(s)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Awning / Canopy</fullName>
+                <default>false</default>
+                <label>Awning / Canopy</label>
+            </value>
+            <value>
+                <fullName>Marquee</fullName>
+                <default>false</default>
+                <label>Marquee</label>
+            </value>
+            <value>
+                <fullName>Projecting</fullName>
+                <default>false</default>
+                <label>Projecting</label>
+            </value>
+            <value>
+                <fullName>Shingle</fullName>
+                <default>false</default>
+                <label>Shingle</label>
+            </value>
+            <value>
+                <fullName>Wall</fullName>
+                <default>false</default>
+                <label>Wall</label>
+            </value>
+            <value>
+                <fullName>Window</fullName>
+                <default>false</default>
+                <label>Window</label>
+            </value>
+            <value>
+                <fullName>Monument</fullName>
+                <default>false</default>
+                <label>Monument</label>
+            </value>
+            <value>
+                <fullName>Skyline</fullName>
+                <default>false</default>
+                <label>Skyline</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

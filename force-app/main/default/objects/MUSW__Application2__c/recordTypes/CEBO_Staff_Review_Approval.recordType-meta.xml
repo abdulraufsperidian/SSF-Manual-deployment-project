@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CEBO_Staff_Review_Approval</fullName>
+    <active>true</active>
+    <compactLayoutAssignment>CEBO_Application_Compact_Layout</compactLayoutAssignment>
+    <label>Staff Review Approval</label>
+    <picklistValues>
+        <picklist>Addition_Modification_Type__c</picklist>
+        <values>
+            <fullName>Ground Floor Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Story</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Application_Parent_Type__c</picklist>
+        <values>
+            <fullName>Planning Application</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Business_license_application__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CEBO_Final_Decision__c</picklist>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Fees</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CEBO_Stage__c</picklist>
+        <values>
+            <fullName>Appeal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>CEBO_Sub_Type__c</picklist>
+        <values>
+            <fullName>Conditional</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conformance Certificate</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lot Line Verification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Zoning</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Verification</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Does_this_Include_a_Change_of_Use__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Eligible_Facilities_Request_EFR__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Existing_Approved_MLA__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Facility_Installation_Type__c</picklist>
+        <values>
+            <fullName>Co-location of an Existing Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Co-location on a Rooftop</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Rooftop</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Tower</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Facility_Type__c</picklist>
+        <values>
+            <fullName>Addition%2FModification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Facility</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Have_you_completed_a_Pre_Application_Rev__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Have_you_had_a_Preliminary_Consultation__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Height_of_Replacement_Sign__c</picklist>
+        <values>
+            <fullName>Larger than existing sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Same or less than existing sign</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Improvements_Proposed__c</picklist>
+        <values>
+            <fullName>Exterior</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interior</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Interior %26 Exterior</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Includes_Subdivision_Tentative_Map__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Increase_in_Total_Building_Height__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_the_Building_Over_50_Years_Old__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_this_for_a_Single_Family_Dwelling_Uni__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Is_this_within_an_ADU_or_JADU__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Laserfiche_Status__c</picklist>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Failed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initiated</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Uploaded</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Applicant_Relationship__c</picklist>
+        <values>
+            <fullName>Agent%2FRepresentative of Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Architect</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Designer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Developer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Engineer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Licensed Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Primary Contact</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property Owner</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Construction_Type__c</picklist>
+        <values>
+            <fullName>IA - Fire Resistive Non-Combustible %28High-rise%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IB - Fire Resistive Non-Combustible %28Mid-rise%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIA - Protected Non-Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIB - Unprotected Non-Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIIA - Ordinary Protected Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IIIB - Ordinary Unprotected Combustible</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>IV - Heavy Timber</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VA - Protected Wood Frame</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VB - Unprotected Wood Frame</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Class__c</picklist>
+        <values>
+            <fullName>11%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2-3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25%2B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4-25</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__License_Eligibility__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Object_Record_Type__c</picklist>
+        <values>
+            <fullName>Animal_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Beekeeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Building_Photo_Specific</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBOContractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBO_Code_Enforcement_Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>CEBO_Permit_Inspection</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Film_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Fire_Permit_revision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lot_Line_Adjustment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>OTC_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outside_Service_Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre_Application_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private_Event_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private_Outdoor_Dining</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Property_Merger</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Quick_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered_Licensed_Contractor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Registered_Licensed_Contractor_Residential</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Residential_Building</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Restaurant</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sewer_Lateral</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small_Cell_Tower</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Special_Event_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Storage_Containers</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tentative_Map_Extension</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tiebacks</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trade_Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Traffic_Advisory_Committee_Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Trailer</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Utility_Services</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Object_Type__c</picklist>
+        <values>
+            <fullName>MUSW%5F%5FApplication2%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FComplaint2%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FInspection%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FLicense2%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FPermit2%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>MUSW%5F%5FProject2%5F%5Fc</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Permit_Work_Type__c</picklist>
+        <values>
+            <fullName>400%2B Amp Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Accessory Structure - Pool</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Addition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Annual Renewal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>HVAC</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Installation</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Re-Roof</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Slope Change</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sprinkler</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Structure Removal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Tenant Improvement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Water Heater</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Phase__c</picklist>
+        <values>
+            <fullName>Appeal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Application</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Approved</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Denied</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Final Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Fees</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Initial Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Withdrawn</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Status__c</picklist>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>true</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type2__c</picklist>
+        <values>
+            <fullName>Beekeeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pre-Application Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Private Outdoor Dining</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Short Term Vacation Rental</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Type__c</picklist>
+        <values>
+            <fullName>Development Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Variance</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Class__c</picklist>
+        <values>
+            <fullName>Commercial</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Group__c</picklist>
+        <values>
+            <fullName>A-1 Assembly%2C theaters%2C with stage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-1 Assembly%2C theaters%2C without stage</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-2 Assembly%2C nightclubs</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-2 Assembly%2C restaurants%2C bars%2C banquet halls</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-3 Assembly%2C churches</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-3 Assembly%2C general%2C community halls%2C libraries%2C museums</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>A-4 Assembly%2C arenas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>B Business</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>E Educational</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F-1 Factory and industrial%2C moderate hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>F-2 Factory and industrial%2C low hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H-1 High Hazard%2C explosives</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H-5 HPM</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>H234 High Hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-1 Institutional%2C supervised environment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-2 Institutional%2C hospitals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-2 Institutional%2C nursing homes</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-3 Institutional%2C restrained</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>I-4 Institutional%2C day care facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>M Mercantile</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-1 Residential%2C hotels</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-2 Residential%2C multiple family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-3 Residential%2C one- and two-family</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>R-4 Residential%2C care%2Fassisted living facilities</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>S-1 Storage%2C moderate hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>S-2 Storage%2C low hazard</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>U Utility%2C miscellaneous</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>MUSW__Use_Type__c</picklist>
+        <values>
+            <fullName>Duplex</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Mobile Home</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Multi Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Family Dwelling</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Townhouse</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Modification_Type__c</picklist>
+        <values>
+            <fullName>Both of the above</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change in the number of approved antennas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Change to related equipment</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>New_SF_50_of_Floor_Existing_Area__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Non_Residential_Project_Type__c</picklist>
+        <values>
+            <fullName>Facade Modification%2FAddition</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Construction</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Number_of_beehives__c</picklist>
+        <values>
+            <fullName>1</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>2</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>3</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>4</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>more than 4</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Operation_Type__c</picklist>
+        <values>
+            <fullName>Commercial Manufacturing</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Delivery-Only Operations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Distribution Operations</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Testing Operations</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Part_of_Approved_Development__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Part_of_Approved_Master_Sign_Program__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Planned_Use__c</picklist>
+        <values>
+            <fullName>For Rent</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>For Sale</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Please_Select_from_the_Following__c</picklist>
+        <values>
+            <fullName>Inclusionary In-Lieu Fee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Inclusionary Units On-Site</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pole_Type__c</picklist>
+        <values>
+            <fullName>City-Owned</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pubic Utility-Owned</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Pre_Clearance_Process_Completed__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Project_site_square_footage__c</picklist>
+        <values>
+            <fullName>Less than 10%2C000 square feet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Over 10%2C000 square feet</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Redeveloping_Site_w_Existing_Building__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Remodel_or_New_Square_Footage__c</picklist>
+        <values>
+            <fullName>Internal Remodel</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>New Square Footage</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SSF_Entitlement_Type__c</picklist>
+        <values>
+            <fullName>Affordable Housing Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Appeals</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Beekeeping</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Cannabis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Certificate of Alteration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Chief Planner Decision</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City Attorney Cost Recovery</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>City Pole for Small Cell</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Community Benefit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conditional Use Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Conditional Use Permit Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Density Bonus</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Design Review</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Agreement</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Development Agreement Amendment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental Consistency Analysis</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Environmental Impact Report</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Plan Amendment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>General Plan Conformity</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Master Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Master Plan Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Master Sign Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Minor Use Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Negative Declaration%2C Mitigated Negative Declaration</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Outdoor Dining Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PG%26E Pole for Small Cell</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parcel Map</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Parking Management and Monitoring Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Planned Development</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Precise Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Precise Plan Modification</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Small Cell</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Specific Plan</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Subdivision Map</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Temporary Use Permit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Transportation Demand Management Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Variance</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waivers %26 Modification Major</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Waivers %26 Modification Minor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Map Amendment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Text Amendment</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Zoning Verification Letter</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SSF_Sequence_Number__c</picklist>
+        <values>
+            <fullName>PLN</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Short_term_rental_type__c</picklist>
+        <values>
+            <fullName>Hosted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Non-Hosted</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sign_Application_Category__c</picklist>
+        <values>
+            <fullName>New Master Sign Program</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Single Sign Application</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sign_Height__c</picklist>
+        <values>
+            <fullName>10 to 19%2E9 feet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>20 feet or more</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>6 feet or less</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>7 to 9%2E9 feet</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sign_Square_Footage__c</picklist>
+        <values>
+            <fullName>100 to 299%2E99 sqft</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>25 sqft or less</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>26 to 99%2E9 sqft</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Sign_Type_s__c</picklist>
+        <values>
+            <fullName>Awning %2F Canopy</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Marquee</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Monument</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Projecting</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Shingle</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Skyline</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Wall</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Window</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Square_Footage_of_Replacement_Sign__c</picklist>
+        <values>
+            <fullName>Larger than existing sign</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Same or less than existing sign</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Will_Existing_Building_Be_Demolished__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Will_You_Use_the_State_Density_Bonus__c</picklist>
+        <values>
+            <fullName>No</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Yes</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

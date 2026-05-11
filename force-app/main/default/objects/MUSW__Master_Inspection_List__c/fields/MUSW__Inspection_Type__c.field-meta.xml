@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Inspection_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Inspection Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Building Inspection</fullName>
+                <default>false</default>
+                <label>Building Inspection</label>
+            </value>
+            <value>
+                <fullName>Electrical Inspection</fullName>
+                <default>false</default>
+                <label>Electrical Inspection</label>
+            </value>
+            <value>
+                <fullName>Final Inspection</fullName>
+                <default>false</default>
+                <label>Final Inspection</label>
+            </value>
+            <value>
+                <fullName>Foundation</fullName>
+                <default>false</default>
+                <label>Foundation</label>
+            </value>
+            <value>
+                <fullName>Framing</fullName>
+                <default>false</default>
+                <label>Framing</label>
+            </value>
+            <value>
+                <fullName>Rough-In Electrical</fullName>
+                <default>false</default>
+                <label>Rough-In Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough-In Plumbing</fullName>
+                <default>false</default>
+                <label>Rough-In Plumbing</label>
+            </value>
+            <value>
+                <fullName>Rough-In Mechanical</fullName>
+                <default>false</default>
+                <label>Rough-In Mechanical</label>
+            </value>
+            <value>
+                <fullName>Final Plumbing</fullName>
+                <default>false</default>
+                <label>Final Plumbing</label>
+            </value>
+            <value>
+                <fullName>Final Building</fullName>
+                <default>false</default>
+                <label>Final Building</label>
+            </value>
+            <value>
+                <fullName>Mechanical</fullName>
+                <default>false</default>
+                <label>Mechanical</label>
+            </value>
+            <value>
+                <fullName>Plumbing</fullName>
+                <default>false</default>
+                <label>Plumbing</label>
+            </value>
+            <value>
+                <fullName>Final Electrical</fullName>
+                <default>false</default>
+                <label>Final Electrical</label>
+            </value>
+            <value>
+                <fullName>Site</fullName>
+                <default>false</default>
+                <label>Site</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Grading</fullName>
+                <default>false</default>
+                <label>Grading</label>
+            </value>
+            <value>
+                <fullName>Insulation</fullName>
+                <default>false</default>
+                <label>Insulation</label>
+            </value>
+            <value>
+                <fullName>Roof In-Progress</fullName>
+                <default>false</default>
+                <label>Roof In-Progress</label>
+            </value>
+            <value>
+                <fullName>Building Final</fullName>
+                <default>false</default>
+                <label>Building Final</label>
+            </value>
+            <value>
+                <fullName>Overlay Pre-inspection</fullName>
+                <default>false</default>
+                <label>Overlay Pre-inspection</label>
+            </value>
+            <value>
+                <fullName>Roof Nailing</fullName>
+                <default>false</default>
+                <label>Roof Nailing</label>
+            </value>
+            <value>
+                <fullName>Underground Plumbing</fullName>
+                <default>false</default>
+                <label>Underground Plumbing</label>
+            </value>
+            <value>
+                <fullName>Underground Electrical</fullName>
+                <default>false</default>
+                <label>Underground Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough Frame</fullName>
+                <default>false</default>
+                <label>Rough Frame</label>
+            </value>
+            <value>
+                <fullName>Rough Mechanical</fullName>
+                <default>false</default>
+                <label>Rough Mechanical</label>
+            </value>
+            <value>
+                <fullName>Rough Electrical</fullName>
+                <default>false</default>
+                <label>Rough Electrical</label>
+            </value>
+            <value>
+                <fullName>Rough Plumbing</fullName>
+                <default>false</default>
+                <label>Rough Plumbing</label>
+            </value>
+            <value>
+                <fullName>Drywall</fullName>
+                <default>false</default>
+                <label>Drywall</label>
+            </value>
+            <value>
+                <fullName>Pre-Inspection</fullName>
+                <default>false</default>
+                <label>Pre-Inspection</label>
+            </value>
+            <value>
+                <fullName>Rough Framing</fullName>
+                <default>false</default>
+                <label>Rough Framing</label>
+            </value>
+            <value>
+                <fullName>Above Rough-in Inspection</fullName>
+                <default>false</default>
+                <label>Above Rough-in Inspection</label>
+            </value>
+            <value>
+                <fullName>Acceptance Test</fullName>
+                <default>false</default>
+                <label>Acceptance Test</label>
+            </value>
+            <value>
+                <fullName>Additive manufacturing</fullName>
+                <default>false</default>
+                <label>Additive manufacturing</label>
+            </value>
+            <value>
+                <fullName>Aerosol products, aerosol cooking spray products, and plastic aerosol 3 products</fullName>
+                <default>false</default>
+                <label>Aerosol products, aerosol cooking spray products, and plastic aerosol 3 products</label>
+            </value>
+            <value>
+                <fullName>Amusement areas</fullName>
+                <default>false</default>
+                <label>Amusement areas</label>
+            </value>
+            <value>
+                <fullName>Aviation facilities</fullName>
+                <default>false</default>
+                <label>Aviation facilities</label>
+            </value>
+            <value>
+                <fullName>Carnivals and fairs</fullName>
+                <default>false</default>
+                <label>Carnivals and fairs</label>
+            </value>
+            <value>
+                <fullName>Cellulose nitrate film</fullName>
+                <default>false</default>
+                <label>Cellulose nitrate film</label>
+            </value>
+            <value>
+                <fullName>Combustible dust-producing operations</fullName>
+                <default>false</default>
+                <label>Combustible dust-producing operations</label>
+            </value>
+            <value>
+                <fullName>Combustible fibers</fullName>
+                <default>false</default>
+                <label>Combustible fibers</label>
+            </value>
+            <value>
+                <fullName>Compressed gases</fullName>
+                <default>false</default>
+                <label>Compressed gases</label>
+            </value>
+            <value>
+                <fullName>Covered and open mall buildings</fullName>
+                <default>false</default>
+                <label>Covered and open mall buildings</label>
+            </value>
+            <value>
+                <fullName>Cryogenic fluids</fullName>
+                <default>false</default>
+                <label>Cryogenic fluids</label>
+            </value>
+            <value>
+                <fullName>Cutting and welding</fullName>
+                <default>false</default>
+                <label>Cutting and welding</label>
+            </value>
+            <value>
+                <fullName>Dry cleaning</fullName>
+                <default>false</default>
+                <label>Dry cleaning</label>
+            </value>
+            <value>
+                <fullName>Energy storage systems</fullName>
+                <default>false</default>
+                <label>Energy storage systems</label>
+            </value>
+            <value>
+                <fullName>Equipment &amp; anchoring</fullName>
+                <default>false</default>
+                <label>Equipment &amp; anchoring</label>
+            </value>
+            <value>
+                <fullName>Equipment Location/Detection system</fullName>
+                <default>false</default>
+                <label>Equipment Location/Detection system</label>
+            </value>
+            <value>
+                <fullName>Exhibits and trade shows</fullName>
+                <default>false</default>
+                <label>Exhibits and trade shows</label>
+            </value>
+            <value>
+                <fullName>Explosives</fullName>
+                <default>false</default>
+                <label>Explosives</label>
+            </value>
+            <value>
+                <fullName>Fire Final</fullName>
+                <default>false</default>
+                <label>Fire Final</label>
+            </value>
+            <value>
+                <fullName>Fire hydrants and valves</fullName>
+                <default>false</default>
+                <label>Fire hydrants and valves</label>
+            </value>
+            <value>
+                <fullName>Flammable and combustible liquids</fullName>
+                <default>false</default>
+                <label>Flammable and combustible liquids</label>
+            </value>
+            <value>
+                <fullName>Floor finishing</fullName>
+                <default>false</default>
+                <label>Floor finishing</label>
+            </value>
+            <value>
+                <fullName>Flush</fullName>
+                <default>false</default>
+                <label>Flush</label>
+            </value>
+            <value>
+                <fullName>Fruit and crop ripening</fullName>
+                <default>false</default>
+                <label>Fruit and crop ripening</label>
+            </value>
+            <value>
+                <fullName>Functional test</fullName>
+                <default>false</default>
+                <label>Functional test</label>
+            </value>
+            <value>
+                <fullName>Fumigation and insecticidal fogging</fullName>
+                <default>false</default>
+                <label>Fumigation and insecticidal fogging</label>
+            </value>
+            <value>
+                <fullName>Pressure Test</fullName>
+                <default>false</default>
+                <label>Pressure Test</label>
+            </value>
+            <value>
+                <fullName>Hazardous materials</fullName>
+                <default>false</default>
+                <label>Hazardous materials</label>
+            </value>
+            <value>
+                <fullName>High-piled storage</fullName>
+                <default>false</default>
+                <label>High-piled storage</label>
+            </value>
+            <value>
+                <fullName>High-rise structures</fullName>
+                <default>false</default>
+                <label>High-rise structures</label>
+            </value>
+            <value>
+                <fullName>Hot work operations</fullName>
+                <default>false</default>
+                <label>Hot work operations</label>
+            </value>
+            <value>
+                <fullName>HPM facilities</fullName>
+                <default>false</default>
+                <label>HPM facilities</label>
+            </value>
+            <value>
+                <fullName>Hydrostatic pressure test</fullName>
+                <default>false</default>
+                <label>Hydrostatic pressure test</label>
+            </value>
+            <value>
+                <fullName>Indoor plant cultivation</fullName>
+                <default>false</default>
+                <label>Indoor plant cultivation</label>
+            </value>
+            <value>
+                <fullName>Industrial ovens</fullName>
+                <default>false</default>
+                <label>Industrial ovens</label>
+            </value>
+            <value>
+                <fullName>Installation</fullName>
+                <default>false</default>
+                <label>Installation</label>
+            </value>
+            <value>
+                <fullName>Leak/Pressure test</fullName>
+                <default>false</default>
+                <label>Leak/Pressure test</label>
+            </value>
+            <value>
+                <fullName>Piping rough-in</fullName>
+                <default>false</default>
+                <label>Piping rough-in</label>
+            </value>
+            <value>
+                <fullName>Piping, protection &amp; restraints</fullName>
+                <default>false</default>
+                <label>Piping, protection &amp; restraints</label>
+            </value>
+            <value>
+                <fullName>Pressure Rest</fullName>
+                <default>false</default>
+                <label>Pressure Rest</label>
+            </value>
+            <value>
+                <fullName>Pyrotechnics special effects material</fullName>
+                <default>false</default>
+                <label>Pyrotechnics special effects material</label>
+            </value>
+            <value>
+                <fullName>Rough-in</fullName>
+                <default>false</default>
+                <label>Rough-in</label>
+            </value>
+            <value>
+                <fullName>Rough-in wiring / Device placement</fullName>
+                <default>false</default>
+                <label>Rough-in wiring / Device placement</label>
+            </value>
+            <value>
+                <fullName>Setup</fullName>
+                <default>false</default>
+                <label>Setup</label>
+            </value>
+            <value>
+                <fullName>Spraying or dipping</fullName>
+                <default>false</default>
+                <label>Spraying or dipping</label>
+            </value>
+            <value>
+                <fullName>State-owned building or any state-occupied building</fullName>
+                <default>false</default>
+                <label>State-owned building or any state-occupied building</label>
+            </value>
+            <value>
+                <fullName>Storage Cabinets/Control Areas</fullName>
+                <default>false</default>
+                <label>Storage Cabinets/Control Areas</label>
+            </value>
+            <value>
+                <fullName>Storage of scrap tires and tire byproducts</fullName>
+                <default>false</default>
+                <label>Storage of scrap tires and tire byproducts</label>
+            </value>
+            <value>
+                <fullName>System/Device Installation</fullName>
+                <default>false</default>
+                <label>System/Device Installation</label>
+            </value>
+            <value>
+                <fullName>Temporary membrane structures, special event structures and tents</fullName>
+                <default>false</default>
+                <label>Temporary membrane structures, special event structures and tents</label>
+            </value>
+            <value>
+                <fullName>Hydrostatic/Pneumatic Pressure Test</fullName>
+                <default>false</default>
+                <label>Hydrostatic/Pneumatic Pressure Test</label>
+            </value>
+            <value>
+                <fullName>Racking</fullName>
+                <default>false</default>
+                <label>Racking</label>
+            </value>
+            <value>
+                <fullName>Encroachment Inspection</fullName>
+                <default>false</default>
+                <label>Encroachment Inspection</label>
+            </value>
+            <value>
+                <fullName>Pre Construction Meeting</fullName>
+                <default>false</default>
+                <label>Pre Construction Meeting</label>
+            </value>
+            <value>
+                <fullName>Engineering Final</fullName>
+                <default>false</default>
+                <label>Engineering Final</label>
+            </value>
+            <value>
+                <fullName>Pre-Pour</fullName>
+                <default>false</default>
+                <label>Pre-Pour</label>
+            </value>
+            <value>
+                <fullName>Rough Sewer</fullName>
+                <default>false</default>
+                <label>Rough Sewer</label>
+            </value>
+            <value>
+                <fullName>Maintenance Department Inspections</fullName>
+                <default>false</default>
+                <label>Maintenance Department Inspections</label>
+            </value>
+            <value>
+                <fullName>Animal Permit Inspection</fullName>
+                <default>false</default>
+                <label>Animal Permit Inspection</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier X</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier X</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 1</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 1</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 2</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 2</label>
+            </value>
+            <value>
+                <fullName>Title 19 Inspection - Tier 3</fullName>
+                <default>false</default>
+                <label>Title 19 Inspection - Tier 3</label>
+            </value>
+            <value>
+                <fullName>Annual Fire Operational Use Inspection</fullName>
+                <default>false</default>
+                <label>Annual Fire Operational Use Inspection</label>
+            </value>
+            <value>
+                <fullName>Ext Shear</fullName>
+                <default>false</default>
+                <label>Ext Shear</label>
+            </value>
+            <value>
+                <fullName>Waterproofing</fullName>
+                <default>false</default>
+                <label>Waterproofing</label>
+            </value>
+            <value>
+                <fullName>Elec Meter Release</fullName>
+                <default>false</default>
+                <label>Elec Meter Release</label>
+            </value>
+            <value>
+                <fullName>Gas Piping</fullName>
+                <default>false</default>
+                <label>Gas Piping</label>
+            </value>
+            <value>
+                <fullName>Gas Test</fullName>
+                <default>false</default>
+                <label>Gas Test</label>
+            </value>
+            <value>
+                <fullName>WQC Final</fullName>
+                <default>false</default>
+                <label>WQC Final</label>
+            </value>
+            <value>
+                <fullName>Gas Meter Release</fullName>
+                <default>false</default>
+                <label>Gas Meter Release</label>
+            </value>
+            <value>
+                <fullName>Planning Final</fullName>
+                <default>false</default>
+                <label>Planning Final</label>
+            </value>
+            <value>
+                <fullName>Partial Final</fullName>
+                <default>false</default>
+                <label>Partial Final</label>
+            </value>
+            <value>
+                <fullName>PD Final</fullName>
+                <default>false</default>
+                <label>PD Final</label>
+            </value>
+            <value>
+                <fullName>Smoke Detector</fullName>
+                <default>false</default>
+                <label>Smoke Detector</label>
+            </value>
+            <value>
+                <fullName>ENERGY STORAGE SYSTEM</fullName>
+                <default>false</default>
+                <label>ENERGY STORAGE SYSTEM</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Rec - Public Art Installation Inspection</fullName>
+                <default>false</default>
+                <label>Parks &amp; Rec - Public Art Installation Inspection</label>
+            </value>
+            <value>
+                <fullName>After Hour Inspection</fullName>
+                <default>false</default>
+                <label>After Hour Inspection</label>
+            </value>
+            <value>
+                <fullName>Gas Detection</fullName>
+                <default>false</default>
+                <label>Gas Detection</label>
+            </value>
+            <value>
+                <fullName>Fire Construction Inspection</fullName>
+                <default>false</default>
+                <label>Fire Construction Inspection</label>
+            </value>
+            <value>
+                <fullName>Temporary Membrane Structure And Tents</fullName>
+                <default>false</default>
+                <label>Temporary Membrane Structure And Tents</label>
+            </value>
+            <value>
+                <fullName>B Occupancy</fullName>
+                <default>false</default>
+                <label>B Occupancy</label>
+            </value>
+            <value>
+                <fullName>Open Flames And Candles</fullName>
+                <default>false</default>
+                <label>Open Flames And Candles</label>
+            </value>
+            <value>
+                <fullName>Open Flames And Torches</fullName>
+                <default>false</default>
+                <label>Open Flames And Torches</label>
+            </value>
+            <value>
+                <fullName>Organic Coating</fullName>
+                <default>false</default>
+                <label>Organic Coating</label>
+            </value>
+            <value>
+                <fullName>Outdoor Assembly Events</fullName>
+                <default>false</default>
+                <label>Outdoor Assembly Events</label>
+            </value>
+            <value>
+                <fullName>Place Of Assembly</fullName>
+                <default>false</default>
+                <label>Place Of Assembly</label>
+            </value>
+            <value>
+                <fullName>Plant Extraction Systems</fullName>
+                <default>false</default>
+                <label>Plant Extraction Systems</label>
+            </value>
+            <value>
+                <fullName>Pyrotechnic Special Effects Material</fullName>
+                <default>false</default>
+                <label>Pyrotechnic Special Effects Material</label>
+            </value>
+            <value>
+                <fullName>Refrigeration Equipment</fullName>
+                <default>false</default>
+                <label>Refrigeration Equipment</label>
+            </value>
+            <value>
+                <fullName>Repair Garage</fullName>
+                <default>false</default>
+                <label>Repair Garage</label>
+            </value>
+            <value>
+                <fullName>Temporary Membrane Structure</fullName>
+                <default>false</default>
+                <label>Temporary Membrane Structure</label>
+            </value>
+            <value>
+                <fullName>Wood Products</fullName>
+                <default>false</default>
+                <label>Wood Products</label>
+            </value>
+            <value>
+                <fullName>Hot Work</fullName>
+                <default>false</default>
+                <label>Hot Work</label>
+            </value>
+            <value>
+                <fullName>Lp-gas</fullName>
+                <default>false</default>
+                <label>Lp-gas</label>
+            </value>
+            <value>
+                <fullName>Lumber Yards And Woodworking Plants</fullName>
+                <default>false</default>
+                <label>Lumber Yards And Woodworking Plants</label>
+            </value>
+            <value>
+                <fullName>Miscellaneous Combustible Storage</fullName>
+                <default>false</default>
+                <label>Miscellaneous Combustible Storage</label>
+            </value>
+            <value>
+                <fullName>Mobile Food Preparation Vehicles</fullName>
+                <default>false</default>
+                <label>Mobile Food Preparation Vehicles</label>
+            </value>
+            <value>
+                <fullName>Motor Fuel-dispensing Facilities</fullName>
+                <default>false</default>
+                <label>Motor Fuel-dispensing Facilities</label>
+            </value>
+            <value>
+                <fullName>Open Burning</fullName>
+                <default>false</default>
+                <label>Open Burning</label>
+            </value>
+            <value>
+                <fullName>Annual Inspection</fullName>
+                <default>false</default>
+                <label>Annual Inspection</label>
+            </value>
+            <value>
+                <fullName>Amusement Building</fullName>
+                <default>false</default>
+                <label>Amusement Building</label>
+            </value>
+            <value>
+                <fullName>Fire Prevention Inspection</fullName>
+                <default>false</default>
+                <label>Fire Prevention Inspection</label>
+            </value>
+            <value>
+                <fullName>I-4 Occupancy</fullName>
+                <default>false</default>
+                <label>I-4 Occupancy</label>
+            </value>
+            <value>
+                <fullName>A-2 Occupancy</fullName>
+                <default>false</default>
+                <label>A-2 Occupancy</label>
+            </value>
+            <value>
+                <fullName>A-3 Occupancy</fullName>
+                <default>false</default>
+                <label>A-3 Occupancy</label>
+            </value>
+            <value>
+                <fullName>Aerosol</fullName>
+                <default>false</default>
+                <label>Aerosol</label>
+            </value>
+            <value>
+                <fullName>E Occupancy</fullName>
+                <default>false</default>
+                <label>E Occupancy</label>
+            </value>
+            <value>
+                <fullName>F-1 Occupancy</fullName>
+                <default>false</default>
+                <label>F-1 Occupancy</label>
+            </value>
+            <value>
+                <fullName>F-2 Occupancy</fullName>
+                <default>false</default>
+                <label>F-2 Occupancy</label>
+            </value>
+            <value>
+                <fullName>H Occupancy</fullName>
+                <default>false</default>
+                <label>H Occupancy</label>
+            </value>
+            <value>
+                <fullName>I Occupancy</fullName>
+                <default>false</default>
+                <label>I Occupancy</label>
+            </value>
+            <value>
+                <fullName>I-2 Occupancy</fullName>
+                <default>false</default>
+                <label>I-2 Occupancy</label>
+            </value>
+            <value>
+                <fullName>L Occupancy</fullName>
+                <default>false</default>
+                <label>L Occupancy</label>
+            </value>
+            <value>
+                <fullName>M Occupancy</fullName>
+                <default>false</default>
+                <label>M Occupancy</label>
+            </value>
+            <value>
+                <fullName>Mixed Use</fullName>
+                <default>false</default>
+                <label>Mixed Use</label>
+            </value>
+            <value>
+                <fullName>NFPA 25</fullName>
+                <default>false</default>
+                <label>NFPA 25</label>
+            </value>
+            <value>
+                <fullName>R-1 Inspection</fullName>
+                <default>false</default>
+                <label>R-1 Inspection</label>
+            </value>
+            <value>
+                <fullName>R-1 Occupancy</fullName>
+                <default>false</default>
+                <label>R-1 Occupancy</label>
+            </value>
+            <value>
+                <fullName>R-2 Occupancy</fullName>
+                <default>false</default>
+                <label>R-2 Occupancy</label>
+            </value>
+            <value>
+                <fullName>R-3 Occupancy</fullName>
+                <default>false</default>
+                <label>R-3 Occupancy</label>
+            </value>
+            <value>
+                <fullName>R-3.1 Occupancy</fullName>
+                <default>false</default>
+                <label>R-3.1 Occupancy</label>
+            </value>
+            <value>
+                <fullName>R-4 Occupancy</fullName>
+                <default>false</default>
+                <label>R-4 Occupancy</label>
+            </value>
+            <value>
+                <fullName>S-1 Occupancy</fullName>
+                <default>false</default>
+                <label>S-1 Occupancy</label>
+            </value>
+            <value>
+                <fullName>S-2 Occupancy</fullName>
+                <default>false</default>
+                <label>S-2 Occupancy</label>
+            </value>
+            <value>
+                <fullName>U Occupancy</fullName>
+                <default>false</default>
+                <label>U Occupancy</label>
+            </value>
+            <value>
+                <fullName>WQC Stormwater O&amp;M Inspection</fullName>
+                <default>false</default>
+                <label>WQC Stormwater O&amp;M Inspection</label>
+            </value>
+            <value>
+                <fullName>WQC Inspection</fullName>
+                <default>false</default>
+                <label>WQC Inspection</label>
+            </value>
+            <value>
+                <fullName>Carnivals</fullName>
+                <default>false</default>
+                <label>Carnivals</label>
+            </value>
+            <value>
+                <fullName>Misc Inspection</fullName>
+                <default>false</default>
+                <label>Misc Inspection</label>
+            </value>
+            <value>
+                <fullName>Rebar Installation</fullName>
+                <default>false</default>
+                <label>Rebar Installation</label>
+            </value>
+            <value>
+                <fullName>Assemblies</fullName>
+                <default>false</default>
+                <label>Assemblies</label>
+            </value>
+            <value>
+                <fullName>Fire Pre Inspection</fullName>
+                <default>false</default>
+                <label>Fire Pre Inspection</label>
+            </value>
+            <value>
+                <fullName>Lathe</fullName>
+                <default>false</default>
+                <label>Lathe</label>
+            </value>
+            <value>
+                <fullName>Acceptance test/Final</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Acceptance test/Final</label>
+            </value>
+            <value>
+                <fullName>Foundation Inspection</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Foundation Inspection</label>
+            </value>
+            <value>
+                <fullName>Hydrostatic/Pneumatic Pressure Rest</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Hydrostatic/Pneumatic Pressure Rest</label>
+            </value>
+            <value>
+                <fullName>Repair Garage And Motor...</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Repair Garage And Motor...</label>
+            </value>
+            <value>
+                <fullName>Site Inspection</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Site Inspection</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

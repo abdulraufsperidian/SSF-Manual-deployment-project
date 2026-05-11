@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Permit_Tech_cannot_set_Final_Review</fullName>
+    <active>false</active>
+    <description>shibija:25May25:for Commercial building permits:Permit Tech cannot set Final Review Status=Completed/Completed Action=Approved if Permit Classification = Not Yet Determined</description>
+    <errorConditionFormula>AND(OR(Text(MUSW__Permit2__r.Permit_Classification__c)=&apos;Not Yet Determined&apos;,ISBLANK(Text(MUSW__Permit2__r.Permit_Classification__c))),OR(ISPICKVAL(MUSW__Completed_Action__c,&apos;Approved&apos;),ISPICKVAL(MUSW__Completed_Action__c,&apos;Approved with Conditions&apos;)),OR(ISPICKVAL( MUSW__Type__c ,&apos;Building Final Review&apos;),ISPICKVAL( MUSW__Type__c ,&apos;Fire Final Review&apos;)), OR(ISPICKVAL(MUSW__Permit2__r.Parent_Permit_Type__c  ,&apos;Building&apos;),ISPICKVAL( MUSW__Permit2__r.MUSW__Type2__c,&apos;Fire Construction&apos;)))</errorConditionFormula>
+    <errorMessage>Owner/Builder or Licensed Contractor distinction has not been made</errorMessage>
+</ValidationRule>

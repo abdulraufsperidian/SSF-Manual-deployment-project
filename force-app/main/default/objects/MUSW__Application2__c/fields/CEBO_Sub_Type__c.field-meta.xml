@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CEBO_Sub_Type__c</fullName>
+    <label>Sub Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>MUSW__Type2__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>CEBO_Application_Sub_Types</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Cannabis</controllingFieldValue>
+            <valueName>New Cannabis Operation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cannabis</controllingFieldValue>
+            <valueName>Renewal of Existing Cannabis Operation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cannabis</controllingFieldValue>
+            <controllingFieldValue>Wireless Facility</controllingFieldValue>
+            <controllingFieldValue>Residential</controllingFieldValue>
+            <controllingFieldValue>Non-Residential</controllingFieldValue>
+            <valueName>Project</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wireless Facility</controllingFieldValue>
+            <valueName>Small Cell within Public Right of Way</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Wireless Facility</controllingFieldValue>
+            <valueName>Private</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sign</controllingFieldValue>
+            <valueName>New Signage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sign</controllingFieldValue>
+            <valueName>Replacement of Existing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Sign</controllingFieldValue>
+            <valueName>Amendment to Existing Master Sign Program</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Private Outdoor Dining</controllingFieldValue>
+            <valueName>Sidewalk Dining Area</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Private Outdoor Dining</controllingFieldValue>
+            <valueName>Parking Lane Dining Area</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Application Review</controllingFieldValue>
+            <valueName>Residential</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Pre-Application Review</controllingFieldValue>
+            <valueName>Non-Residential</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Residential</controllingFieldValue>
+            <controllingFieldValue>Non-Residential</controllingFieldValue>
+            <valueName>New Construction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Residential</controllingFieldValue>
+            <controllingFieldValue>Non-Residential</controllingFieldValue>
+            <valueName>Addition/Modification</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Non-Residential</controllingFieldValue>
+            <valueName>Change of Use</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

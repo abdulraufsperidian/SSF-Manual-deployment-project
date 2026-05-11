@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Validate_Total_Fees_Match</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+  NOT(ISNEW()),
+  ISPICKVAL(MUSW__Type__c, &quot;Pre-application review&quot;),
+  OR(
+    ISCHANGED(MUSW__Phase__c),
+    ISCHANGED(MUSW__Status__c)
+  ),
+  MUSW__Total_Balance__c &lt;&gt; 0
+)</errorConditionFormula>
+    <errorMessage>Cannot move out of Application Phase until all submissions are completed and fees are paid.</errorMessage>
+</ValidationRule>

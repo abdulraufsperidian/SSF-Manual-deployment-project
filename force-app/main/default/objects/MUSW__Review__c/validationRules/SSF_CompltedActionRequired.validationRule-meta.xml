@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_CompltedActionRequired</fullName>
+    <active>true</active>
+    <description>shibija:02-June25:all review to complete provide comletedaction</description>
+    <errorConditionFormula>AND(Text(MUSW__Status__c)=&apos;Completed&apos;,ISBLANK(TEXT(MUSW__Completed_Action__c)))</errorConditionFormula>
+    <errorDisplayField>MUSW__Completed_Action__c</errorDisplayField>
+    <errorMessage>Completed Action is required to complete review.</errorMessage>
+</ValidationRule>

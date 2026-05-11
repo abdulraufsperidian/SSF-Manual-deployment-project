@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Code_Enforcement_Queue_Violation</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Code Enforcement Queue</label>
+    <queue>Code_Enforcement_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

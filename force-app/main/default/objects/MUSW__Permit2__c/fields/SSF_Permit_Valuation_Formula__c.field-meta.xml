@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Permit_Valuation_Formula__c</fullName>
+    <description>shibija:23May25: to add in filter mapping of commercial plan check fees to filter with valuation, Release 1 #36521:commercial Plan check fee</description>
+    <externalId>false</externalId>
+    <formula>IF(
+    TEXT(MUSW__Type2__c) = &apos;Private Event Permit&apos; &amp;&amp; Business_Days_to_Event__c &lt; 30,
+    &apos;Medium&apos;,
+If(Text( MUSW__Type2__c )=&apos;Commercial Building&apos;,if(MUSW__Valuation__c &lt;50000,&apos;Low&apos;,if(MUSW__Valuation__c &gt;1000000,&apos;High&apos;,&apos;Medium&apos;)),if(MUSW__Valuation__c &lt;100000,&apos;Low&apos;,&apos;High&apos;))
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Permit Valuation Formula</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

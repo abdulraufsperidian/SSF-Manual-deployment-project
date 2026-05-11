@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Type_of_Function__c</fullName>
+    <description>Rauf: 13Oct25:Created for Private Event Permit</description>
+    <label>Type of Function</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Anniversary Party</fullName>
+                <default>false</default>
+                <label>Anniversary Party</label>
+            </value>
+            <value>
+                <fullName>Award Ceremony</fullName>
+                <default>false</default>
+                <label>Award Ceremony</label>
+            </value>
+            <value>
+                <fullName>Baby Shower</fullName>
+                <default>false</default>
+                <label>Baby Shower</label>
+            </value>
+            <value>
+                <fullName>Banquet</fullName>
+                <default>false</default>
+                <label>Banquet</label>
+            </value>
+            <value>
+                <fullName>Bicycle Event</fullName>
+                <default>false</default>
+                <label>Bicycle Event</label>
+            </value>
+            <value>
+                <fullName>Birthday Party</fullName>
+                <default>false</default>
+                <label>Birthday Party</label>
+            </value>
+            <value>
+                <fullName>Car Show</fullName>
+                <default>false</default>
+                <label>Car Show</label>
+            </value>
+            <value>
+                <fullName>Catillion</fullName>
+                <default>false</default>
+                <label>Catillion</label>
+            </value>
+            <value>
+                <fullName>Celebration of Life</fullName>
+                <default>false</default>
+                <label>Celebration of Life</label>
+            </value>
+            <value>
+                <fullName>Class Reunions</fullName>
+                <default>false</default>
+                <label>Class Reunions</label>
+            </value>
+            <value>
+                <fullName>Club Member/Private Event</fullName>
+                <default>false</default>
+                <label>Club Member/Private Event</label>
+            </value>
+            <value>
+                <fullName>Cocktail Reception</fullName>
+                <default>false</default>
+                <label>Cocktail Reception</label>
+            </value>
+            <value>
+                <fullName>Concert</fullName>
+                <default>false</default>
+                <label>Concert</label>
+            </value>
+            <value>
+                <fullName>Corporate Event</fullName>
+                <default>false</default>
+                <label>Corporate Event</label>
+            </value>
+            <value>
+                <fullName>Cultural Event</fullName>
+                <default>false</default>
+                <label>Cultural Event</label>
+            </value>
+            <value>
+                <fullName>Dance Recital</fullName>
+                <default>false</default>
+                <label>Dance Recital</label>
+            </value>
+            <value>
+                <fullName>Dinner Dance</fullName>
+                <default>false</default>
+                <label>Dinner Dance</label>
+            </value>
+            <value>
+                <fullName>Festivals/Carnival</fullName>
+                <default>false</default>
+                <label>Festivals/Carnival</label>
+            </value>
+            <value>
+                <fullName>Fun Run/Walk</fullName>
+                <default>false</default>
+                <label>Fun Run/Walk</label>
+            </value>
+            <value>
+                <fullName>Fundraiser</fullName>
+                <default>false</default>
+                <label>Fundraiser</label>
+            </value>
+            <value>
+                <fullName>Funeral Reception</fullName>
+                <default>false</default>
+                <label>Funeral Reception</label>
+            </value>
+            <value>
+                <fullName>Graduation Party</fullName>
+                <default>false</default>
+                <label>Graduation Party</label>
+            </value>
+            <value>
+                <fullName>Installation Dinner/Ceremony</fullName>
+                <default>false</default>
+                <label>Installation Dinner/Ceremony</label>
+            </value>
+            <value>
+                <fullName>Memorial Service</fullName>
+                <default>false</default>
+                <label>Memorial Service</label>
+            </value>
+            <value>
+                <fullName>Quinceanera</fullName>
+                <default>false</default>
+                <label>Quinceanera</label>
+            </value>
+            <value>
+                <fullName>Religious Event</fullName>
+                <default>false</default>
+                <label>Religious Event</label>
+            </value>
+            <value>
+                <fullName>SSF Unified School District Events</fullName>
+                <default>false</default>
+                <label>SSF Unified School District Events</label>
+            </value>
+            <value>
+                <fullName>Sweet 16th</fullName>
+                <default>false</default>
+                <label>Sweet 16th</label>
+            </value>
+            <value>
+                <fullName>Trade Show</fullName>
+                <default>false</default>
+                <label>Trade Show</label>
+            </value>
+            <value>
+                <fullName>Traffic Control</fullName>
+                <default>false</default>
+                <label>Traffic Control</label>
+            </value>
+            <value>
+                <fullName>Wake or Repass</fullName>
+                <default>false</default>
+                <label>Wake or Repass</label>
+            </value>
+            <value>
+                <fullName>Weddings</fullName>
+                <default>false</default>
+                <label>Weddings</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

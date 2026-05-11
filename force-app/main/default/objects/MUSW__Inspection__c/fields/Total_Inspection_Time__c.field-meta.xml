@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Inspection_Time__c</fullName>
+    <description>Umema: 16-Sept-2025: Created for Inspection Time/Cost Tracking</description>
+    <externalId>false</externalId>
+    <formula>IF( ISPICKVAL(MUSW__Status__c, &apos;Completed&apos;),  
+Business_Hours_Inspection_Time__c  +  After_Hours_Inspection_Time__c , 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Inspection Time</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

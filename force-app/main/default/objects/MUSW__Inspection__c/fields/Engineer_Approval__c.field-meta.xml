@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engineer_Approval__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Umema: 2-Sep-2025: Created for Permit Inspections Fields and Functionality</description>
+    <label>Engineer Approval</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

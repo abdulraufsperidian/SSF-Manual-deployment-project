@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Beekeeping_Application_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>MUSW__Type2__c</fields>
+    <fields>Number_of_beehives__c</fields>
+    <fields>MUSW__Phase__c</fields>
+    <fields>MUSW__Status__c</fields>
+    <label>Beekeeping Application Compact Layout</label>
+</CompactLayout>

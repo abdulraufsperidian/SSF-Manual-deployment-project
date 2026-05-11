@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_Milestone__c</fullName>
+    <description>Umema: 16-Feb-2026: Created for Add Review Window Changes</description>
+    <externalId>false</externalId>
+    <formula>TEXT(MUSW__Milestone_Template__r.MUSW__Milestone_Name__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Milestone</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

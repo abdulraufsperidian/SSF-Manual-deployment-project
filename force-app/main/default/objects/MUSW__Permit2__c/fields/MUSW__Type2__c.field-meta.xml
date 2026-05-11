@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Type2__c</fullName>
+    <deprecated>false</deprecated>
+    <description>The permit type. This is typically related to the record type.</description>
+    <label>Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Parent_Permit_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>MUSW__Permit_Types</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Major Encroachment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Miscellaneous</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Minor Encroachment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Potholing</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Revocable</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Sewer Laterals Repair</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Small Cell Tower</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Utility Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Tiebacks</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
+            <valueName>Storage Containers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Easement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Engineering Agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Final/Parcel Map</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Lot Line Adjustment</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Outside Service Agreement</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Property Merger</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
+            <valueName>Tentative Map Extension</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Furnace Replacement (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Water Heater (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Bathroom Update No Walls Moving (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Kitchen Update No Walls Moving (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>SolarAPP (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>EV Charger (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Garage Door (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Service Upgrade (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Windows (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Siding (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>OTC Permit</controllingFieldValue>
+            <valueName>Reroof (OTC)</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Commercial Building</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Residential Building</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Photovoltaic</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Fire</controllingFieldValue>
+            <valueName>Fire Construction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Police Department</controllingFieldValue>
+            <valueName>Private Event Permit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Revision</controllingFieldValue>
+            <valueName>Building Permit Revision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Revision</controllingFieldValue>
+            <valueName>Fire Permit revision</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__Use_Type__c</fullName>
+    <deprecated>false</deprecated>
+    <label>Use Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>CEBO_Sub_Type__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetName>MUSW__Use_Types</valueSetName>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Single Family</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Multi-Family</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Change of Use</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Commercial/Retail</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Change of Use</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Hotel</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Change of Use</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Office/R&amp;D</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Change of Use</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Industrial</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>New Construction</controllingFieldValue>
+            <controllingFieldValue>Addition/Modification</controllingFieldValue>
+            <controllingFieldValue>Change of Use</controllingFieldValue>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Civic</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Single Family Dwelling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Multi Family Dwelling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Mobile Home</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Duplex</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>Townhouse</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>1-10 Units</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Project</controllingFieldValue>
+            <valueName>11+ Units</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

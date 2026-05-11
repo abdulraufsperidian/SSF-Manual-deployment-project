@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Building_Inspection_Inspection</fullName>
+    <columns>NAME</columns>
+    <filterScope>Queue</filterScope>
+    <label>Building Inspection</label>
+    <queue>Building_Inspection</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

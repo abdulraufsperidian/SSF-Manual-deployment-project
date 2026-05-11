@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Entitlement_Type__c</fullName>
+    <description>Rauf: 9/12/2025: US: 70110 for fee template</description>
+    <label>Entitlement Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Beekeeping</fullName>
+                <default>false</default>
+                <label>Beekeeping</label>
+            </value>
+            <value>
+                <fullName>Certificate of Alteration</fullName>
+                <default>false</default>
+                <label>Certificate of Alteration</label>
+            </value>
+            <value>
+                <fullName>Conditional Use Permit</fullName>
+                <default>false</default>
+                <label>Conditional Use Permit</label>
+            </value>
+            <value>
+                <fullName>Conditional Use Permit Modification</fullName>
+                <default>false</default>
+                <label>Conditional Use Permit Modification</label>
+            </value>
+            <value>
+                <fullName>Development Agreement</fullName>
+                <default>false</default>
+                <label>Development Agreement</label>
+            </value>
+            <value>
+                <fullName>Environmental Consistency Analysis</fullName>
+                <default>false</default>
+                <label>Environmental Consistency Analysis</label>
+            </value>
+            <value>
+                <fullName>Environmental Impact Report</fullName>
+                <default>false</default>
+                <label>Environmental Impact Report</label>
+            </value>
+            <value>
+                <fullName>General Plan Amendment</fullName>
+                <default>false</default>
+                <label>General Plan Amendment</label>
+            </value>
+            <value>
+                <fullName>Master Plan</fullName>
+                <default>false</default>
+                <label>Master Plan</label>
+            </value>
+            <value>
+                <fullName>Master Sign Program</fullName>
+                <default>false</default>
+                <label>Master Sign Program</label>
+            </value>
+            <value>
+                <fullName>Minor Use Permit</fullName>
+                <default>false</default>
+                <label>Minor Use Permit</label>
+            </value>
+            <value>
+                <fullName>Negative Declaration, Mitigated Negative Declaration</fullName>
+                <default>false</default>
+                <label>Negative Declaration, Mitigated Negative Declaration</label>
+            </value>
+            <value>
+                <fullName>Outdoor Dining Permit</fullName>
+                <default>false</default>
+                <label>Outdoor Dining Permit</label>
+            </value>
+            <value>
+                <fullName>Planned Development</fullName>
+                <default>false</default>
+                <label>Planned Development</label>
+            </value>
+            <value>
+                <fullName>Parcel Map</fullName>
+                <default>false</default>
+                <label>Parcel Map</label>
+            </value>
+            <value>
+                <fullName>Precise Plan</fullName>
+                <default>false</default>
+                <label>Precise Plan</label>
+            </value>
+            <value>
+                <fullName>Precise Plan Modification</fullName>
+                <default>false</default>
+                <label>Precise Plan Modification</label>
+            </value>
+            <value>
+                <fullName>Tentative Subdivision Map</fullName>
+                <default>false</default>
+                <label>Tentative Subdivision Map</label>
+            </value>
+            <value>
+                <fullName>Specific Plan</fullName>
+                <default>false</default>
+                <label>Specific Plan</label>
+            </value>
+            <value>
+                <fullName>Temporary Use Permit</fullName>
+                <default>false</default>
+                <label>Temporary Use Permit</label>
+            </value>
+            <value>
+                <fullName>Variance</fullName>
+                <default>false</default>
+                <label>Variance</label>
+            </value>
+            <value>
+                <fullName>Waivers &amp; Modification Minor</fullName>
+                <default>false</default>
+                <label>Waivers &amp; Modification Minor</label>
+            </value>
+            <value>
+                <fullName>Waivers &amp; Modification Major</fullName>
+                <default>false</default>
+                <label>Waivers &amp; Modification Major</label>
+            </value>
+            <value>
+                <fullName>Zoning Text Amendment</fullName>
+                <default>false</default>
+                <label>Zoning Text Amendment</label>
+            </value>
+            <value>
+                <fullName>Zoning Verification Letter</fullName>
+                <default>false</default>
+                <label>Zoning Verification Letter</label>
+            </value>
+            <value>
+                <fullName>Minor Use Permit Modification</fullName>
+                <default>false</default>
+                <label>Minor Use Permit Modification</label>
+            </value>
+            <value>
+                <fullName>Design Review Modification</fullName>
+                <default>false</default>
+                <label>Design Review Modification</label>
+            </value>
+            <value>
+                <fullName>Planned Development Modification</fullName>
+                <default>false</default>
+                <label>Planned Development Modification</label>
+            </value>
+            <value>
+                <fullName>Sign Permit</fullName>
+                <default>false</default>
+                <label>Sign Permit</label>
+            </value>
+            <value>
+                <fullName>Specific Plan Amendment</fullName>
+                <default>false</default>
+                <label>Specific Plan Amendment</label>
+            </value>
+            <value>
+                <fullName>Short Term Rental</fullName>
+                <default>false</default>
+                <label>Short Term Rental</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

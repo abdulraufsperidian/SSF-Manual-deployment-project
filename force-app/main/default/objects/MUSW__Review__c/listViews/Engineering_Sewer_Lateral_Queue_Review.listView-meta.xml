@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Engineering_Sewer_Lateral_Queue_Review</fullName>
+    <filterScope>Queue</filterScope>
+    <label>Engineering Sewer Lateral Queue</label>
+    <queue>Engineering_Sewer_Lateral_Queue</queue>
+    <sharedTo>
+        <allInternalUsers></allInternalUsers>
+    </sharedTo>
+</ListView>

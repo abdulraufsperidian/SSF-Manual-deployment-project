@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_File_Uploaded__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>shibija:04Jun25:when File uploaded need to send notification to back office user, this field will be updated from content version trigger to indicate file upload</description>
+    <label>File Uploaded</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

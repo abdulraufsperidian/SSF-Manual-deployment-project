@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Improvements_Proposed__c</fullName>
+    <description>Rauf:4Sept25: for USER STORY 70093</description>
+    <inlineHelpText>Please select all that apply</inlineHelpText>
+    <label>Improvements Proposed</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Exterior</fullName>
+                <default>false</default>
+                <label>Exterior</label>
+            </value>
+            <value>
+                <fullName>Interior</fullName>
+                <default>false</default>
+                <label>Interior</label>
+            </value>
+            <value>
+                <fullName>Interior &amp; Exterior</fullName>
+                <default>false</default>
+                <label>Interior &amp; Exterior</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

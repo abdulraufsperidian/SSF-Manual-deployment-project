@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Application_Sub_Type__c</fullName>
+    <description>Rauf: 28July25: Created for Planning application story</description>
+    <label>Application Sub Type</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Flood Zone</fullName>
+                <default>false</default>
+                <label>Flood Zone</label>
+            </value>
+            <value>
+                <fullName>Zoning</fullName>
+                <default>false</default>
+                <label>Zoning</label>
+            </value>
+            <value>
+                <fullName>Preliminary Site Plan</fullName>
+                <default>false</default>
+                <label>Preliminary Site Plan</label>
+            </value>
+            <value>
+                <fullName>Final Site Plan</fullName>
+                <default>false</default>
+                <label>Final Site Plan</label>
+            </value>
+            <value>
+                <fullName>Site Plan Amendment</fullName>
+                <default>false</default>
+                <label>Site Plan Amendment</label>
+            </value>
+            <value>
+                <fullName>Request</fullName>
+                <default>false</default>
+                <label>Request</label>
+            </value>
+            <value>
+                <fullName>Amendment</fullName>
+                <default>false</default>
+                <label>Amendment</label>
+            </value>
+            <value>
+                <fullName>Renewal</fullName>
+                <default>false</default>
+                <label>Renewal</label>
+            </value>
+            <value>
+                <fullName>Split</fullName>
+                <default>false</default>
+                <label>Split</label>
+            </value>
+            <value>
+                <fullName>Merge / Amalgamation</fullName>
+                <default>false</default>
+                <label>Merge / Amalgamation</label>
+            </value>
+            <value>
+                <fullName>Lot Line Adjustment</fullName>
+                <default>false</default>
+                <label>Lot Line Adjustment</label>
+            </value>
+            <value>
+                <fullName>Multi-Lot</fullName>
+                <default>false</default>
+                <label>Multi-Lot</label>
+            </value>
+            <value>
+                <fullName>Re-Zoning</fullName>
+                <default>false</default>
+                <label>Re-Zoning</label>
+            </value>
+            <value>
+                <fullName>Development</fullName>
+                <default>false</default>
+                <label>Development</label>
+            </value>
+            <value>
+                <fullName>General Plan</fullName>
+                <default>false</default>
+                <label>General Plan</label>
+            </value>
+            <value>
+                <fullName>Area Plan</fullName>
+                <default>false</default>
+                <label>Area Plan</label>
+            </value>
+            <value>
+                <fullName>Liquor</fullName>
+                <default>false</default>
+                <label>Liquor</label>
+            </value>
+            <value>
+                <fullName>Specific</fullName>
+                <default>false</default>
+                <label>Specific</label>
+            </value>
+            <value>
+                <fullName>Zoning Verification</fullName>
+                <default>false</default>
+                <label>Zoning Verification</label>
+            </value>
+            <value>
+                <fullName>Lot Line Verification</fullName>
+                <default>false</default>
+                <label>Lot Line Verification</label>
+            </value>
+            <value>
+                <fullName>Conformance Certificate</fullName>
+                <default>false</default>
+                <label>Conformance Certificate</label>
+            </value>
+            <value>
+                <fullName>Conditional</fullName>
+                <default>false</default>
+                <label>Conditional</label>
+            </value>
+            <value>
+                <fullName>Residential</fullName>
+                <default>false</default>
+                <label>Residential</label>
+            </value>
+            <value>
+                <fullName>Non-Residential</fullName>
+                <default>false</default>
+                <label>Non-Residential</label>
+            </value>
+            <value>
+                <fullName>New Construction</fullName>
+                <default>false</default>
+                <label>New Construction</label>
+            </value>
+            <value>
+                <fullName>Addition/Modification</fullName>
+                <default>false</default>
+                <label>Addition/Modification</label>
+            </value>
+            <value>
+                <fullName>Change of Use</fullName>
+                <default>false</default>
+                <label>Change of Use</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>5</visibleLines>
+</CustomField>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Department__c</fullName>
+    <description>Umema: 2-Sep-2025: Created for Permit Inspections Fields and Functionality</description>
+    <label>Department</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Building</fullName>
+                <default>false</default>
+                <label>Building</label>
+            </value>
+            <value>
+                <fullName>Fire</fullName>
+                <default>false</default>
+                <label>Fire</label>
+            </value>
+            <value>
+                <fullName>Engineering</fullName>
+                <default>false</default>
+                <label>Engineering</label>
+            </value>
+            <value>
+                <fullName>Police</fullName>
+                <default>false</default>
+                <label>Police</label>
+            </value>
+            <value>
+                <fullName>Parks &amp; Recreation</fullName>
+                <default>false</default>
+                <label>Parks &amp; Recreation</label>
+            </value>
+            <value>
+                <fullName>Fire Construction</fullName>
+                <default>false</default>
+                <label>Fire Construction</label>
+            </value>
+            <value>
+                <fullName>Fire Prevention</fullName>
+                <default>false</default>
+                <label>Fire Prevention</label>
+            </value>
+            <value>
+                <fullName>Fire Operational</fullName>
+                <default>false</default>
+                <label>Fire Operational</label>
+            </value>
+            <value>
+                <fullName>Water Quality</fullName>
+                <default>false</default>
+                <label>Water Quality</label>
+            </value>
+            <value>
+                <fullName>Maintenance Department</fullName>
+                <default>false</default>
+                <label>Maintenance Department</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -54,10 +54,41 @@
         </values>
     </picklistValues>
     <picklistValues>
+        <picklist>MUSW__Status__c</picklist>
+        <values>
+            <fullName>Canceled</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Completed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expired</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>In Progress</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pending</fullName>
+            <default>true</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
         <picklist>MUSW__Type2__c</picklist>
+        <values>
+            <fullName>Bingo</fullName>
+            <default>false</default>
+        </values>
         <values>
             <fullName>Private Event Permit</fullName>
             <default>true</default>
+        </values>
+        <values>
+            <fullName>Special Event Permit</fullName>
+            <default>false</default>
         </values>
     </picklistValues>
     <picklistValues>
@@ -167,15 +198,7 @@
             <default>false</default>
         </values>
         <values>
-            <fullName>Fernekes Building</fullName>
-            <default>false</default>
-        </values>
-        <values>
             <fullName>Genentech</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>LPR %28Library%2C Park %26 Rec%29</fullName>
             <default>false</default>
         </values>
         <values>
@@ -184,10 +207,6 @@
         </values>
         <values>
             <fullName>Morelos Hall</fullName>
-            <default>false</default>
-        </values>
-        <values>
-            <fullName>Municipal Services Building %28MSB%29</fullName>
             <default>false</default>
         </values>
         <values>
@@ -223,11 +242,34 @@
             <default>false</default>
         </values>
         <values>
-            <fullName>Westborough Recreation Building %28Alice Bulos Community Center%29</fullName>
+            <fullName>Women%E2%80%99s Club</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>SSF_Sequence_Number__c</picklist>
+        <values>
+            <fullName>AP</fullName>
             <default>false</default>
         </values>
         <values>
-            <fullName>Women%E2%80%99s Club</fullName>
+            <fullName>B</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>BD</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EYY</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>PE</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>SE</fullName>
             <default>false</default>
         </values>
     </picklistValues>
@@ -431,6 +473,10 @@
         </values>
         <values>
             <fullName>Memorial Service</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Other</fullName>
             <default>false</default>
         </values>
         <values>

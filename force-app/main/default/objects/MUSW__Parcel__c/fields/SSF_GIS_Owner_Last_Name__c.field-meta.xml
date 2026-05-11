@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_GIS_Owner_Last_Name__c</fullName>
+    <description>shibija:15May25:to store owner name from GIS Sync
+28:april-26:renamed for new layer</description>
+    <externalId>false</externalId>
+    <label>CONAME OR THIRD OWNER</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

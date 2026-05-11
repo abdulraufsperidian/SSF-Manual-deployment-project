@@ -4,9 +4,45 @@
     <description>shibija:23May25: to add in filter mapping of commercial plan check fees to filter with valuation, Release 1 #36521:commercial Plan check fee</description>
     <externalId>false</externalId>
     <formula>IF(
-    TEXT(MUSW__Type2__c) = &apos;Private Event Permit&apos; &amp;&amp; Business_Days_to_Event__c &lt; 30,
+    TEXT(MUSW__Type2__c) = &apos;Private Event Permit&apos; 
+        &amp;&amp; Business_Days_to_Event__c &lt; 30,
     &apos;Medium&apos;,
-If(Text( MUSW__Type2__c )=&apos;Commercial Building&apos;,if(MUSW__Valuation__c &lt;50000,&apos;Low&apos;,if(MUSW__Valuation__c &gt;1000000,&apos;High&apos;,&apos;Medium&apos;)),if(MUSW__Valuation__c &lt;100000,&apos;Low&apos;,&apos;High&apos;))
+
+    IF(
+        TEXT(MUSW__Type2__c) = &apos;Commercial Building&apos;,
+        IF(
+            MUSW__Valuation__c &lt; 50000,
+            &apos;Low&apos;,
+            IF(
+                MUSW__Valuation__c &gt; 1000000,
+                &apos;High&apos;,
+                &apos;Medium&apos;
+            )
+        ),
+
+        IF(
+              OR(
+              TEXT(MUSW__Type2__c) = &apos;Sign&apos;,
+              TEXT(MUSW__Type2__c) = &apos;Sewer Lateral&apos;,
+              TEXT(MUSW__Type2__c) = &apos;Trailer&apos;
+              )
+            ,
+            IF(
+                MUSW__Valuation__c &lt; 50000,
+                &apos;Low&apos;,
+                IF(
+                    MUSW__Valuation__c &gt; 100000,
+                    &apos;High&apos;,
+                    &apos;Medium&apos;
+                )
+            ),
+            IF(
+                MUSW__Valuation__c &lt; 100000,
+                &apos;Low&apos;,
+                &apos;High&apos;
+            )
+        )
+    )
 )</formula>
     <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
     <label>Permit Valuation Formula</label>

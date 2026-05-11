@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>SSF_GIS_SITE_ST_PR__c</fullName>
+    <description>shibija:13May25:created for GIS Sync
+28-April-26:renamed and change size for new parcel layer</description>
+    <externalId>false</externalId>
+    <label>Mailing Address 3</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

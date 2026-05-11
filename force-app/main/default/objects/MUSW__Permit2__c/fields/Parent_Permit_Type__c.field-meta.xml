@@ -92,6 +92,16 @@
                 <default>false</default>
                 <label>Engineering - Mapping</label>
             </value>
+            <value>
+                <fullName>Traffic Advisory Committee</fullName>
+                <default>false</default>
+                <label>Traffic Advisory Committee</label>
+            </value>
+            <value>
+                <fullName>Legacy</fullName>
+                <default>false</default>
+                <label>Legacy</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MUSW__GIS_Object_Id__c</fullName>
+    <deprecated>false</deprecated>
+    <description>Unique identifier for the record when synced from a GIS system.</description>
+    <externalId>true</externalId>
+    <label>GIS Object Id</label>
+    <length>80</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

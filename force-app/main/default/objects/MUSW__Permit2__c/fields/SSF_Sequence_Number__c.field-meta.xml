@@ -32,6 +32,51 @@
                 <default>false</default>
                 <label>PE</label>
             </value>
+            <value>
+                <fullName>AP</fullName>
+                <default>false</default>
+                <label>AP</label>
+            </value>
+            <value>
+                <fullName>BINGO</fullName>
+                <default>false</default>
+                <label>BINGO</label>
+            </value>
+            <value>
+                <fullName>FP</fullName>
+                <default>false</default>
+                <label>FP</label>
+            </value>
+            <value>
+                <fullName>TP</fullName>
+                <default>false</default>
+                <label>TP</label>
+            </value>
+            <value>
+                <fullName>FOA</fullName>
+                <default>false</default>
+                <label>FOA</label>
+            </value>
+            <value>
+                <fullName>SE</fullName>
+                <default>false</default>
+                <label>SE</label>
+            </value>
+            <value>
+                <fullName>B</fullName>
+                <default>false</default>
+                <label>B</label>
+            </value>
+            <value>
+                <fullName>TAC</fullName>
+                <default>false</default>
+                <label>TAC</label>
+            </value>
+            <value>
+                <fullName>ART</fullName>
+                <default>false</default>
+                <label>ART</label>
+            </value>
         </valueSetDefinition>
     </valueSet>
 </CustomField>

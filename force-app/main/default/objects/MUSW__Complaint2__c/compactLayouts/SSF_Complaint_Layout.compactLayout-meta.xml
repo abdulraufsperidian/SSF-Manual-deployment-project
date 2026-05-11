@@ -8,6 +8,5 @@
     <fields>MUSW__Type2__c</fields>
     <fields>CEBO_Sub_Type__c</fields>
     <fields>CEBO_Age__c</fields>
-    <fields>MUSW__Closed_Date__c</fields>
     <label>SSF Complaint Layout</label>
 </CompactLayout>

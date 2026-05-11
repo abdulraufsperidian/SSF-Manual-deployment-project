@@ -43,15 +43,35 @@
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
-            <valueName>Utility Services</valueName>
-        </valueSettings>
-        <valueSettings>
-            <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
             <valueName>Tiebacks</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Engineering - Encroachment</controllingFieldValue>
             <valueName>Storage Containers</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Sewer Lateral</controllingFieldValue>
+            <valueName>Sewer Lateral Compliance Certificate</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Sewer Lateral</controllingFieldValue>
+            <valueName>Sewer Lateral 180-Day Extension</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Dig Once</controllingFieldValue>
+            <valueName>Dig Once</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Land Work</controllingFieldValue>
+            <valueName>Hauling</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Land Work</controllingFieldValue>
+            <valueName>Grading</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Engineering - Transportation</controllingFieldValue>
+            <valueName>Transportation</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
@@ -80,6 +100,90 @@
         <valueSettings>
             <controllingFieldValue>Engineering - Mapping</controllingFieldValue>
             <valueName>Tentative Map Extension</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Traffic Advisory Committee</controllingFieldValue>
+            <valueName>Traffic Advisory Committee Review</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>ANNUAL HIGH RISE BLD</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>ENGINE INSPECTION</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>FIRE CLEARANCE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>FIRE PREVENTION ANNU</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>HIGHRISE ANNUAL</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>HOME SAFETY INSPECTI</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>NEW BUSINESS OCCUPANCY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>NEW OCCUPANCY BUSINE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>PREINSPECT DAY CARE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>PREINSPECT RES CARE</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>R1 OCCUPANCY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>R2 OCCUPANCY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>R3.1 OCCUPANCY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>RES SMOKE DETECTOR</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>SPECIAL ACTIVITY</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>TITLE 19 5 YEAR PERM</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>WELO</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>FIRE PREVENTION INSPECTION</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>RENEWABLE PERMIT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Legacy</controllingFieldValue>
+            <valueName>MISCELLANEOUS_Legacy</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>OTC Permit</controllingFieldValue>
@@ -138,12 +242,52 @@
             <valueName>Photovoltaic</valueName>
         </valueSettings>
         <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Sign</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Trailer</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Building</controllingFieldValue>
+            <valueName>Sewer Lateral</valueName>
+        </valueSettings>
+        <valueSettings>
             <controllingFieldValue>Fire</controllingFieldValue>
             <valueName>Fire Construction</valueName>
         </valueSettings>
         <valueSettings>
+            <controllingFieldValue>Fire</controllingFieldValue>
+            <valueName>Fire Operational</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Parks &amp; Recreation</controllingFieldValue>
+            <valueName>Tree Permit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Parks &amp; Recreation</controllingFieldValue>
+            <valueName>Public Art Installation</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>City Clerk</controllingFieldValue>
+            <valueName>Animal Permit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>City Manager</controllingFieldValue>
+            <valueName>Film Permit</valueName>
+        </valueSettings>
+        <valueSettings>
             <controllingFieldValue>Police Department</controllingFieldValue>
             <valueName>Private Event Permit</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Police Department</controllingFieldValue>
+            <valueName>Bingo</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Police Department</controllingFieldValue>
+            <valueName>Special Event Permit</valueName>
         </valueSettings>
         <valueSettings>
             <controllingFieldValue>Revision</controllingFieldValue>
@@ -152,6 +296,10 @@
         <valueSettings>
             <controllingFieldValue>Revision</controllingFieldValue>
             <valueName>Fire Permit revision</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Revision</controllingFieldValue>
+            <valueName>Engineering Permit Revision</valueName>
         </valueSettings>
     </valueSet>
 </CustomField>
